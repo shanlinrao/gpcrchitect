@@ -1,1 +1,1 @@
-# gpcrchitect
+# GPCRchitect
