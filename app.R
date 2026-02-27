@@ -27,7 +27,7 @@ source("R/functions.R")
 
 # RETRIEVE NETWORK DATA ########################################################
 
-data.version <- 'v2025.06'
+data.version <- 'v2026.01'
 
 GPCRdb.accessed <- '2025-06'
 HPA.version <- 'v23.0'
