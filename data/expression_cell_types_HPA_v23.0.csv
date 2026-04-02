@@ -20366,464 +20366,464 @@
 "vascular: schwann cells","GNAS","GNAS","P63092","GNAS",324.9,324.9,324.9,324.9
 "vascular: smooth muscle cells","GNAS","GNAS","P63092","GNAS",831.3333,831.333333333333,1151.2,617.5
 "vascular: t-cells","GNAS","GNAS","P63092","GNAS",447,447,447,447
-"adipose tissue: adipocytes","GNAS2","GNAS","P63092","GNAS",948.4,948.4,948.4,948.4
-"adipose tissue: b-cells","GNAS2","GNAS","P63092","GNAS",902.5,902.5,902.5,902.5
-"adipose tissue: dendritic cells","GNAS2","GNAS","P63092","GNAS",899.8,899.8,899.8,899.8
-"adipose tissue: fibroblasts","GNAS2","GNAS","P63092","GNAS",872.35,872.35,916.7,801.5
-"adipose tissue: macrophages","GNAS2","GNAS","P63092","GNAS",942.4667,942.466666666667,1276.8,771.1
-"adipose tissue: monocytes","GNAS2","GNAS","P63092","GNAS",575.9,575.9,575.9,575.9
-"adipose tissue: nk-cells","GNAS2","GNAS","P63092","GNAS",546.3,546.3,655.8,436.8
-"adipose tissue: schwann cells","GNAS2","GNAS","P63092","GNAS",1342.9,1342.9,1342.9,1342.9
-"adipose tissue: smooth muscle cells","GNAS2","GNAS","P63092","GNAS",821.9,821.9,821.9,821.9
-"adipose tissue: t-cells","GNAS2","GNAS","P63092","GNAS",912.3429,912.342857142857,1236.2,564.5
-"bone marrow: b-cells","GNAS2","GNAS","P63092","GNAS",105.9,105.9,108,103.8
-"bone marrow: erythroid cells","GNAS2","GNAS","P63092","GNAS",129.5,129.5,129.5,129.5
-"bone marrow: macrophages","GNAS2","GNAS","P63092","GNAS",156.1,156.1,156.1,156.1
-"bone marrow: plasma cells","GNAS2","GNAS","P63092","GNAS",164.6,164.6,164.6,164.6
-"bone marrow: t-cells","GNAS2","GNAS","P63092","GNAS",86.98,86.98,113.9,66.5
-"brain: astrocytes","GNAS2","GNAS","P63092","GNAS",182.1,182.1,182.1,182.1
-"brain: excitatory neurons","GNAS2","GNAS","P63092","GNAS",216.2885,216.288461538462,327.9,138.8
-"brain: inhibitory neurons","GNAS2","GNAS","P63092","GNAS",423.2643,423.264285714286,848.1,277.1
-"brain: microglial cells","GNAS2","GNAS","P63092","GNAS",225.4,225.4,225.4,225.4
-"brain: oligodendrocyte precursor cells","GNAS2","GNAS","P63092","GNAS",182.5,182.5,182.5,182.5
-"brain: oligodendrocytes","GNAS2","GNAS","P63092","GNAS",150.95,150.95,157.6,144.3
-"breast: adipocytes","GNAS2","GNAS","P63092","GNAS",835.5,835.5,1182.1,471.4
-"breast: breast glandular cells","GNAS2","GNAS","P63092","GNAS",532.6429,532.642857142857,961.2,272.4
-"breast: breast myoepithelial cells","GNAS2","GNAS","P63092","GNAS",846.1,846.1,846.1,846.1
-"breast: endothelial cells","GNAS2","GNAS","P63092","GNAS",1580,1580,1580,1580
-"breast: fibroblasts","GNAS2","GNAS","P63092","GNAS",423.0333,423.033333333333,559.8,192
-"breast: macrophages","GNAS2","GNAS","P63092","GNAS",1015.5667,1015.56666666667,1072.7,930.7
-"breast: smooth muscle cells","GNAS2","GNAS","P63092","GNAS",881.4,881.4,881.4,881.4
-"breast: t-cells","GNAS2","GNAS","P63092","GNAS",627.96,627.96,944.6,384.2
-"bronchus: basal respiratory cells","GNAS2","GNAS","P63092","GNAS",120.62,120.62,145.6,95
-"bronchus: ciliated cells","GNAS2","GNAS","P63092","GNAS",143.4333,143.433333333333,170.2,109.9
-"bronchus: club cells","GNAS2","GNAS","P63092","GNAS",136.16,136.16,179.9,99.2
-"bronchus: ionocytes","GNAS2","GNAS","P63092","GNAS",140.6,140.6,140.6,140.6
-"bronchus: smooth muscle cells","GNAS2","GNAS","P63092","GNAS",562.7,562.7,562.7,562.7
-"colon: distal enterocytes","GNAS2","GNAS","P63092","GNAS",264.75,264.75,397.9,71.3
-"colon: enteroendocrine cells","GNAS2","GNAS","P63092","GNAS",213.1,213.1,213.1,213.1
-"colon: intestinal goblet cells","GNAS2","GNAS","P63092","GNAS",241.6,241.6,241.6,241.6
-"colon: paneth cells","GNAS2","GNAS","P63092","GNAS",275,275,275,275
-"colon: t-cells","GNAS2","GNAS","P63092","GNAS",224.2,224.2,224.2,224.2
-"colon: undifferentiated cells","GNAS2","GNAS","P63092","GNAS",272.9667,272.966666666667,385.7,209.4
-"endometrium: ciliated cells","GNAS2","GNAS","P63092","GNAS",474.5,474.5,474.5,474.5
-"endometrium: endometrial stromal cells","GNAS2","GNAS","P63092","GNAS",535.6625,535.6625,696.1,413.2
-"endometrium: endothelial cells","GNAS2","GNAS","P63092","GNAS",671.2,671.2,725.6,616.8
-"endometrium: glandular and luminal cells","GNAS2","GNAS","P63092","GNAS",800.2909,800.290909090909,1619.9,469.4
-"endometrium: macrophages","GNAS2","GNAS","P63092","GNAS",620.5,620.5,620.5,620.5
-"endometrium: smooth muscle cells","GNAS2","GNAS","P63092","GNAS",643.9,643.9,643.9,643.9
-"endometrium: t-cells","GNAS2","GNAS","P63092","GNAS",619.6,619.6,619.6,619.6
-"esophagus: b-cells","GNAS2","GNAS","P63092","GNAS",106.2,106.2,106.2,106.2
-"esophagus: basal squamous epithelial cells","GNAS2","GNAS","P63092","GNAS",198.8,198.8,198.8,198.8
-"esophagus: endothelial cells","GNAS2","GNAS","P63092","GNAS",580.8,580.8,904.9,256.7
-"esophagus: fibroblasts","GNAS2","GNAS","P63092","GNAS",167.7,167.7,173.4,160.4
-"esophagus: macrophages","GNAS2","GNAS","P63092","GNAS",312.1,312.1,312.1,312.1
-"esophagus: plasma cells","GNAS2","GNAS","P63092","GNAS",197.5,197.5,197.5,197.5
-"esophagus: schwann cells","GNAS2","GNAS","P63092","GNAS",95.8,95.8,95.8,95.8
-"esophagus: smooth muscle cells","GNAS2","GNAS","P63092","GNAS",245.1,245.1,245.1,245.1
-"esophagus: squamous epithelial cells","GNAS2","GNAS","P63092","GNAS",243.0333,243.033333333333,254,229.4
-"esophagus: t-cells","GNAS2","GNAS","P63092","GNAS",138.7,138.7,138.7,138.7
-"eye: bipolar cells","GNAS2","GNAS","P63092","GNAS",410,410,474.8,333.1
-"eye: cone photoreceptor cells","GNAS2","GNAS","P63092","GNAS",93.5,93.5,93.5,93.5
-"eye: horizontal cells","GNAS2","GNAS","P63092","GNAS",735.2,735.2,735.2,735.2
-"eye: muller glia cells","GNAS2","GNAS","P63092","GNAS",861.625,861.625,1450.1,442.5
-"eye: rod photoreceptor cells","GNAS2","GNAS","P63092","GNAS",104.5,104.5,120.9,74.9
-"fallopian tube: ciliated cells","GNAS2","GNAS","P63092","GNAS",576.3,576.3,641.9,472
-"fallopian tube: endothelial cells","GNAS2","GNAS","P63092","GNAS",771,771,771,771
-"fallopian tube: fibroblasts","GNAS2","GNAS","P63092","GNAS",615.35,615.35,728.1,462.4
-"fallopian tube: granulocytes","GNAS2","GNAS","P63092","GNAS",616.1,616.1,616.1,616.1
-"fallopian tube: lymphatic endothelial cells","GNAS2","GNAS","P63092","GNAS",1324.55,1324.55,1666.4,982.7
-"fallopian tube: macrophages","GNAS2","GNAS","P63092","GNAS",685.45,685.45,847,523.9
-"fallopian tube: neutrophils","GNAS2","GNAS","P63092","GNAS",526.3,526.3,526.3,526.3
-"fallopian tube: plasma cells","GNAS2","GNAS","P63092","GNAS",1418.1,1418.1,1418.1,1418.1
-"fallopian tube: secretory cells","GNAS2","GNAS","P63092","GNAS",704,704,797.1,612.3
-"fallopian tube: smooth muscle cells","GNAS2","GNAS","P63092","GNAS",1050.1667,1050.16666666667,1605.4,730
-"fallopian tube: t-cells","GNAS2","GNAS","P63092","GNAS",732.95,732.95,907.2,573
-"heart muscle: cardiomyocytes","GNAS2","GNAS","P63092","GNAS",1062.68,1062.68,1261.2,973.6
-"heart muscle: endothelial cells","GNAS2","GNAS","P63092","GNAS",391.85,391.85,400.5,383.2
-"heart muscle: fibroblasts","GNAS2","GNAS","P63092","GNAS",433.3,433.3,433.3,433.3
-"heart muscle: smooth muscle cells","GNAS2","GNAS","P63092","GNAS",362.6,362.6,362.6,362.6
-"kidney: b-cells","GNAS2","GNAS","P63092","GNAS",150.8,150.8,150.8,150.8
-"kidney: collecting duct cells","GNAS2","GNAS","P63092","GNAS",233.4,233.4,233.4,233.4
-"kidney: distal tubular cells","GNAS2","GNAS","P63092","GNAS",319.6,319.6,319.6,319.6
-"kidney: macrophages","GNAS2","GNAS","P63092","GNAS",206.2,206.2,206.2,206.2
-"kidney: proximal tubular cells","GNAS2","GNAS","P63092","GNAS",109.9,109.9,166.3,55.3
-"kidney: t-cells","GNAS2","GNAS","P63092","GNAS",128.6,128.6,128.6,128.6
-"liver: b-cells","GNAS2","GNAS","P63092","GNAS",256,256,256,256
-"liver: cholangiocytes","GNAS2","GNAS","P63092","GNAS",232.8,232.8,232.8,232.8
-"liver: endothelial cells","GNAS2","GNAS","P63092","GNAS",817.5,817.5,817.5,817.5
-"liver: erythroid cells","GNAS2","GNAS","P63092","GNAS",349.6,349.6,349.6,349.6
-"liver: fibroblasts","GNAS2","GNAS","P63092","GNAS",276.3,276.3,276.3,276.3
-"liver: hepatocytes","GNAS2","GNAS","P63092","GNAS",262.5,262.5,585.6,157.5
-"liver: kupffer cells","GNAS2","GNAS","P63092","GNAS",679.425,679.425,1436.8,242.8
-"liver: plasma cells","GNAS2","GNAS","P63092","GNAS",591.3,591.3,591.3,591.3
-"liver: smooth muscle cells","GNAS2","GNAS","P63092","GNAS",375.7,375.7,375.7,375.7
-"liver: t-cells","GNAS2","GNAS","P63092","GNAS",166,166,206.2,122.4
-"lung: alveolar cells type 1","GNAS2","GNAS","P63092","GNAS",766.35,766.35,919.2,613.5
-"lung: alveolar cells type 2","GNAS2","GNAS","P63092","GNAS",771.275,771.275,858.8,725.1
-"lung: b-cells","GNAS2","GNAS","P63092","GNAS",917.5,917.5,917.5,917.5
-"lung: ciliated cells","GNAS2","GNAS","P63092","GNAS",886.6,886.6,1106.4,666.8
-"lung: club cells","GNAS2","GNAS","P63092","GNAS",827.3,827.3,827.3,827.3
-"lung: endothelial cells","GNAS2","GNAS","P63092","GNAS",611.8,611.8,905.6,369.6
-"lung: fibroblasts","GNAS2","GNAS","P63092","GNAS",564.3,564.3,564.3,564.3
-"lung: granulocytes","GNAS2","GNAS","P63092","GNAS",689.2,689.2,689.2,689.2
-"lung: macrophages","GNAS2","GNAS","P63092","GNAS",1054.2429,1054.24285714286,1531.4,610.1
-"lung: smooth muscle cells","GNAS2","GNAS","P63092","GNAS",686.6,686.6,686.6,686.6
-"lung: t-cells","GNAS2","GNAS","P63092","GNAS",552.45,552.45,658.4,446.5
-"lymph node: b-cells","GNAS2","GNAS","P63092","GNAS",181.3,181.3,199.5,150.7
-"lymph node: mixed cell types","GNAS2","GNAS","P63092","GNAS",159.8,159.8,159.8,159.8
-"lymph node: t-cells","GNAS2","GNAS","P63092","GNAS",138.7333,138.733333333333,167.4,92.8
-"ovary: endothelial cells","GNAS2","GNAS","P63092","GNAS",537.2,537.2,537.2,537.2
-"ovary: granulosa cells","GNAS2","GNAS","P63092","GNAS",456.6,456.6,456.6,456.6
-"ovary: lymphatic endothelial cells","GNAS2","GNAS","P63092","GNAS",605.6,605.6,605.6,605.6
-"ovary: mixed immune cells","GNAS2","GNAS","P63092","GNAS",609.9,609.9,609.9,609.9
-"ovary: oocytes","GNAS2","GNAS","P63092","GNAS",507.3,507.3,507.3,507.3
-"ovary: ovarian stromal cells","GNAS2","GNAS","P63092","GNAS",303.1444,303.144444444444,709.9,180.5
-"ovary: smooth muscle cells","GNAS2","GNAS","P63092","GNAS",967.3,967.3,1534.7,372.4
-"pancreas: ductal cells","GNAS2","GNAS","P63092","GNAS",257.16,257.16,380.8,171.9
-"pancreas: endothelial cells","GNAS2","GNAS","P63092","GNAS",160.3,160.3,160.3,160.3
-"pancreas: exocrine glandular cells","GNAS2","GNAS","P63092","GNAS",284.96,284.96,411.1,173.9
-"pancreas: fibroblasts","GNAS2","GNAS","P63092","GNAS",231,231,231,231
-"pancreas: macrophages","GNAS2","GNAS","P63092","GNAS",193.2,193.2,193.2,193.2
-"pancreas: mixed cell types","GNAS2","GNAS","P63092","GNAS",409.6667,409.666666666667,539.2,291.9
-"pancreas: mixed immune cells","GNAS2","GNAS","P63092","GNAS",171.3,171.3,171.3,171.3
-"pancreas: pancreatic endocrine cells","GNAS2","GNAS","P63092","GNAS",933.9,933.9,933.9,933.9
-"pbmc: b-cells","GNAS2","GNAS","P63092","GNAS",166.2,166.2,166.2,166.2
-"pbmc: dendritic cells","GNAS2","GNAS","P63092","GNAS",302.2,302.2,302.2,302.2
-"pbmc: macrophages","GNAS2","GNAS","P63092","GNAS",249.3,249.3,249.3,249.3
-"pbmc: monocytes","GNAS2","GNAS","P63092","GNAS",232.4,232.4,232.4,232.4
-"pbmc: nk-cells","GNAS2","GNAS","P63092","GNAS",144.1,144.1,144.1,144.1
-"pbmc: platelets","GNAS2","GNAS","P63092","GNAS",779.9,779.9,779.9,779.9
-"pbmc: t-cells","GNAS2","GNAS","P63092","GNAS",162.8,162.8,170.7,154.6
-"placenta: cytotrophoblasts","GNAS2","GNAS","P63092","GNAS",709.4571,709.457142857143,1088.2,401.6
-"placenta: endothelial cells","GNAS2","GNAS","P63092","GNAS",347.4,347.4,347.4,347.4
-"placenta: extravillous trophoblasts","GNAS2","GNAS","P63092","GNAS",270.2,270.2,375.3,129.4
-"placenta: fibroblasts","GNAS2","GNAS","P63092","GNAS",650.1333,650.133333333333,1210,278.7
-"placenta: hofbauer cells","GNAS2","GNAS","P63092","GNAS",316.5333,316.533333333333,390,208.8
-"placenta: mixed immune cells","GNAS2","GNAS","P63092","GNAS",280.3,280.3,315.3,245.3
-"placenta: smooth muscle cells","GNAS2","GNAS","P63092","GNAS",198.5667,198.566666666667,248.9,164.9
-"placenta: syncytiotrophoblasts","GNAS2","GNAS","P63092","GNAS",1226.8,1226.8,1226.8,1226.8
-"placenta: t-cells","GNAS2","GNAS","P63092","GNAS",188.9,188.9,188.9,188.9
-"prostate: basal prostatic cells","GNAS2","GNAS","P63092","GNAS",447.7,447.7,485.7,409.7
-"prostate: club cells","GNAS2","GNAS","P63092","GNAS",494.7,494.7,494.7,494.7
-"prostate: endothelial cells","GNAS2","GNAS","P63092","GNAS",495.75,495.75,528,463.5
-"prostate: fibroblasts","GNAS2","GNAS","P63092","GNAS",440.2,440.2,440.2,440.2
-"prostate: macrophages","GNAS2","GNAS","P63092","GNAS",618.9,618.9,618.9,618.9
-"prostate: mixed cell types","GNAS2","GNAS","P63092","GNAS",747.5667,747.566666666667,821.8,669.3
-"prostate: prostatic glandular cells","GNAS2","GNAS","P63092","GNAS",507.8,507.8,558.6,457
-"prostate: smooth muscle cells","GNAS2","GNAS","P63092","GNAS",733.5,733.5,733.5,733.5
-"prostate: t-cells","GNAS2","GNAS","P63092","GNAS",484.95,484.95,549.6,420.3
-"rectum: distal enterocytes","GNAS2","GNAS","P63092","GNAS",292.7,292.7,292.7,292.7
-"rectum: enteroendocrine cells","GNAS2","GNAS","P63092","GNAS",452.8,452.8,452.8,452.8
-"rectum: intestinal goblet cells","GNAS2","GNAS","P63092","GNAS",287.4,287.4,316.3,243.1
-"rectum: mixed immune cells","GNAS2","GNAS","P63092","GNAS",258,258,258,258
-"rectum: paneth cells","GNAS2","GNAS","P63092","GNAS",262.8,262.8,262.8,262.8
-"rectum: undifferentiated cells","GNAS2","GNAS","P63092","GNAS",289.45,289.45,347.9,231
-"salivary gland: b-cells","GNAS2","GNAS","P63092","GNAS",621,621,641.1,600.9
-"salivary gland: endothelial cells","GNAS2","GNAS","P63092","GNAS",655.4,655.4,655.4,655.4
-"salivary gland: fibroblasts","GNAS2","GNAS","P63092","GNAS",505.4,505.4,528.3,481.8
-"salivary gland: macrophages","GNAS2","GNAS","P63092","GNAS",574.9,574.9,599.9,549.9
-"salivary gland: mixed immune cells","GNAS2","GNAS","P63092","GNAS",573.7,573.7,573.7,573.7
-"salivary gland: mucus glandular cells","GNAS2","GNAS","P63092","GNAS",729.75,729.75,917.3,542.2
-"salivary gland: plasma cells","GNAS2","GNAS","P63092","GNAS",667.5,667.5,667.5,667.5
-"salivary gland: salivary duct cells","GNAS2","GNAS","P63092","GNAS",531.1,531.1,531.1,531.1
-"salivary gland: serous glandular cells","GNAS2","GNAS","P63092","GNAS",1187.5714,1187.57142857143,2238.7,525
-"salivary gland: smooth muscle cells","GNAS2","GNAS","P63092","GNAS",820.95,820.95,929.7,712.2
-"salivary gland: t-cells","GNAS2","GNAS","P63092","GNAS",475.05,475.05,478.7,471.4
-"skeletal muscle: endothelial cells","GNAS2","GNAS","P63092","GNAS",721.1,721.1,815.7,537.1
-"skeletal muscle: fibroblasts","GNAS2","GNAS","P63092","GNAS",782.8333,782.833333333333,1521.2,380.2
-"skeletal muscle: macrophages","GNAS2","GNAS","P63092","GNAS",598.3,598.3,755,441.6
-"skeletal muscle: mixed cell types","GNAS2","GNAS","P63092","GNAS",2216.9,2216.9,3405.5,1028.3
-"skeletal muscle: skeletal myocytes","GNAS2","GNAS","P63092","GNAS",1120.2,1120.2,1120.2,1120.2
-"skeletal muscle: smooth muscle cells","GNAS2","GNAS","P63092","GNAS",532.4,532.4,534.9,529.9
-"skeletal muscle: t-cells","GNAS2","GNAS","P63092","GNAS",545.2,545.2,545.2,545.2
-"skin: b-cells","GNAS2","GNAS","P63092","GNAS",464.1,464.1,464.1,464.1
-"skin: basal keratinocytes","GNAS2","GNAS","P63092","GNAS",122.6,122.6,122.6,122.6
-"skin: endothelial cells","GNAS2","GNAS","P63092","GNAS",387.4,387.4,640.3,228.8
-"skin: fibroblasts","GNAS2","GNAS","P63092","GNAS",203.85,203.85,266.3,168
-"skin: granulocytes","GNAS2","GNAS","P63092","GNAS",221.6,221.6,221.6,221.6
-"skin: langerhans cells","GNAS2","GNAS","P63092","GNAS",429.2,429.2,487.3,371.1
-"skin: macrophages","GNAS2","GNAS","P63092","GNAS",314.2,314.2,314.2,314.2
-"skin: melanocytes","GNAS2","GNAS","P63092","GNAS",192.4,192.4,192.4,192.4
-"skin: smooth muscle cells","GNAS2","GNAS","P63092","GNAS",190.5,190.5,244.1,159.3
-"skin: suprabasal keratinocytes","GNAS2","GNAS","P63092","GNAS",127.5,127.5,127.5,127.5
-"skin: t-cells","GNAS2","GNAS","P63092","GNAS",240.1,240.1,240.1,240.1
-"small intestine: enteroendocrine cells","GNAS2","GNAS","P63092","GNAS",281.5,281.5,281.5,281.5
-"small intestine: intestinal goblet cells","GNAS2","GNAS","P63092","GNAS",172.65,172.65,256.7,88.6
-"small intestine: mixed immune cells","GNAS2","GNAS","P63092","GNAS",48.3,48.3,48.3,48.3
-"small intestine: paneth cells","GNAS2","GNAS","P63092","GNAS",169.2,169.2,169.2,169.2
-"small intestine: proximal enterocytes","GNAS2","GNAS","P63092","GNAS",286.24,286.24,403.8,209.1
-"small intestine: undifferentiated cells","GNAS2","GNAS","P63092","GNAS",191.0333,191.033333333333,270.9,134.4
-"spleen: b-cells","GNAS2","GNAS","P63092","GNAS",141.8,141.8,154.8,128.8
-"spleen: macrophages","GNAS2","GNAS","P63092","GNAS",170.4,170.4,170.4,170.4
-"spleen: plasma cells","GNAS2","GNAS","P63092","GNAS",224.2,224.2,224.2,224.2
-"spleen: t-cells","GNAS2","GNAS","P63092","GNAS",123.98,123.98,143.5,88
-"stomach: b-cells","GNAS2","GNAS","P63092","GNAS",152.7,152.7,152.7,152.7
-"stomach: fibroblasts","GNAS2","GNAS","P63092","GNAS",136.9,136.9,136.9,136.9
-"stomach: gastric mucus-secreting cells","GNAS2","GNAS","P63092","GNAS",177.5,177.5,177.5,177.5
-"stomach: macrophages","GNAS2","GNAS","P63092","GNAS",128.6,128.6,128.6,128.6
-"stomach: plasma cells","GNAS2","GNAS","P63092","GNAS",258.4,258.4,258.4,258.4
-"stomach: t-cells","GNAS2","GNAS","P63092","GNAS",196.8,196.8,254.5,163.4
-"testis: early spermatids","GNAS2","GNAS","P63092","GNAS",686.2333,686.233333333333,820.9,555.3
-"testis: endothelial cells","GNAS2","GNAS","P63092","GNAS",376,376,376,376
-"testis: late spermatids","GNAS2","GNAS","P63092","GNAS",1639.7714,1639.77142857143,2757.5,720.4
-"testis: leydig cells","GNAS2","GNAS","P63092","GNAS",257.2,257.2,257.2,257.2
-"testis: macrophages","GNAS2","GNAS","P63092","GNAS",345.9,345.9,345.9,345.9
-"testis: peritubular cells","GNAS2","GNAS","P63092","GNAS",190.8,190.8,190.8,190.8
-"testis: sertoli cells","GNAS2","GNAS","P63092","GNAS",247.5,247.5,247.5,247.5
-"testis: spermatocytes","GNAS2","GNAS","P63092","GNAS",302.7667,302.766666666667,812.9,27.2
-"testis: spermatogonia","GNAS2","GNAS","P63092","GNAS",96.3,96.3,171,21.6
-"thymus: b-cells","GNAS2","GNAS","P63092","GNAS",587.8,587.8,629.2,546.4
-"thymus: endothelial cells","GNAS2","GNAS","P63092","GNAS",833.5,833.5,894.4,765.7
-"thymus: fibroblasts","GNAS2","GNAS","P63092","GNAS",551.2667,551.266666666667,610.6,519.2
-"thymus: macrophages","GNAS2","GNAS","P63092","GNAS",573.9,573.9,573.9,573.9
-"thymus: mesothelial cells","GNAS2","GNAS","P63092","GNAS",679.6,679.6,679.6,679.6
-"thymus: plasma cells","GNAS2","GNAS","P63092","GNAS",1151.4,1151.4,1170.2,1122.4
-"thymus: smooth muscle cells","GNAS2","GNAS","P63092","GNAS",818.6667,818.666666666667,1007.4,590
-"thymus: t-cells","GNAS2","GNAS","P63092","GNAS",531.55,531.55,586,499.5
-"tongue: basal keratinocytes","GNAS2","GNAS","P63092","GNAS",523.84,523.84,646.1,436.5
-"tongue: endothelial cells","GNAS2","GNAS","P63092","GNAS",523.9,523.9,631.4,416.4
-"tongue: granulocytes","GNAS2","GNAS","P63092","GNAS",354.1,354.1,354.1,354.1
-"tongue: macrophages","GNAS2","GNAS","P63092","GNAS",659.7,659.7,659.7,659.7
-"tongue: serous glandular cells","GNAS2","GNAS","P63092","GNAS",813.1,813.1,813.1,813.1
-"tongue: smooth muscle cells","GNAS2","GNAS","P63092","GNAS",520.3,520.3,520.3,520.3
-"tongue: suprabasal keratinocytes","GNAS2","GNAS","P63092","GNAS",762.3333,762.333333333333,985.3,640
-"tongue: t-cells","GNAS2","GNAS","P63092","GNAS",503.45,503.45,505.6,501.3
-"vascular: endothelial cells","GNAS2","GNAS","P63092","GNAS",847.4,847.4,1008.6,700.6
-"vascular: fibroblasts","GNAS2","GNAS","P63092","GNAS",570.85,570.85,772.9,415.1
-"vascular: macrophages","GNAS2","GNAS","P63092","GNAS",625.05,625.05,677.7,572.4
-"vascular: schwann cells","GNAS2","GNAS","P63092","GNAS",324.9,324.9,324.9,324.9
-"vascular: smooth muscle cells","GNAS2","GNAS","P63092","GNAS",831.3333,831.333333333333,1151.2,617.5
-"vascular: t-cells","GNAS2","GNAS","P63092","GNAS",447,447,447,447
-"adipose tissue: adipocytes","GNAS1","GNAS","Q5JWF2","GNAS",948.4,948.4,948.4,948.4
-"adipose tissue: b-cells","GNAS1","GNAS","Q5JWF2","GNAS",902.5,902.5,902.5,902.5
-"adipose tissue: dendritic cells","GNAS1","GNAS","Q5JWF2","GNAS",899.8,899.8,899.8,899.8
-"adipose tissue: fibroblasts","GNAS1","GNAS","Q5JWF2","GNAS",872.35,872.35,916.7,801.5
-"adipose tissue: macrophages","GNAS1","GNAS","Q5JWF2","GNAS",942.4667,942.466666666667,1276.8,771.1
-"adipose tissue: monocytes","GNAS1","GNAS","Q5JWF2","GNAS",575.9,575.9,575.9,575.9
-"adipose tissue: nk-cells","GNAS1","GNAS","Q5JWF2","GNAS",546.3,546.3,655.8,436.8
-"adipose tissue: schwann cells","GNAS1","GNAS","Q5JWF2","GNAS",1342.9,1342.9,1342.9,1342.9
-"adipose tissue: smooth muscle cells","GNAS1","GNAS","Q5JWF2","GNAS",821.9,821.9,821.9,821.9
-"adipose tissue: t-cells","GNAS1","GNAS","Q5JWF2","GNAS",912.3429,912.342857142857,1236.2,564.5
-"bone marrow: b-cells","GNAS1","GNAS","Q5JWF2","GNAS",105.9,105.9,108,103.8
-"bone marrow: erythroid cells","GNAS1","GNAS","Q5JWF2","GNAS",129.5,129.5,129.5,129.5
-"bone marrow: macrophages","GNAS1","GNAS","Q5JWF2","GNAS",156.1,156.1,156.1,156.1
-"bone marrow: plasma cells","GNAS1","GNAS","Q5JWF2","GNAS",164.6,164.6,164.6,164.6
-"bone marrow: t-cells","GNAS1","GNAS","Q5JWF2","GNAS",86.98,86.98,113.9,66.5
-"brain: astrocytes","GNAS1","GNAS","Q5JWF2","GNAS",182.1,182.1,182.1,182.1
-"brain: excitatory neurons","GNAS1","GNAS","Q5JWF2","GNAS",216.2885,216.288461538462,327.9,138.8
-"brain: inhibitory neurons","GNAS1","GNAS","Q5JWF2","GNAS",423.2643,423.264285714286,848.1,277.1
-"brain: microglial cells","GNAS1","GNAS","Q5JWF2","GNAS",225.4,225.4,225.4,225.4
-"brain: oligodendrocyte precursor cells","GNAS1","GNAS","Q5JWF2","GNAS",182.5,182.5,182.5,182.5
-"brain: oligodendrocytes","GNAS1","GNAS","Q5JWF2","GNAS",150.95,150.95,157.6,144.3
-"breast: adipocytes","GNAS1","GNAS","Q5JWF2","GNAS",835.5,835.5,1182.1,471.4
-"breast: breast glandular cells","GNAS1","GNAS","Q5JWF2","GNAS",532.6429,532.642857142857,961.2,272.4
-"breast: breast myoepithelial cells","GNAS1","GNAS","Q5JWF2","GNAS",846.1,846.1,846.1,846.1
-"breast: endothelial cells","GNAS1","GNAS","Q5JWF2","GNAS",1580,1580,1580,1580
-"breast: fibroblasts","GNAS1","GNAS","Q5JWF2","GNAS",423.0333,423.033333333333,559.8,192
-"breast: macrophages","GNAS1","GNAS","Q5JWF2","GNAS",1015.5667,1015.56666666667,1072.7,930.7
-"breast: smooth muscle cells","GNAS1","GNAS","Q5JWF2","GNAS",881.4,881.4,881.4,881.4
-"breast: t-cells","GNAS1","GNAS","Q5JWF2","GNAS",627.96,627.96,944.6,384.2
-"bronchus: basal respiratory cells","GNAS1","GNAS","Q5JWF2","GNAS",120.62,120.62,145.6,95
-"bronchus: ciliated cells","GNAS1","GNAS","Q5JWF2","GNAS",143.4333,143.433333333333,170.2,109.9
-"bronchus: club cells","GNAS1","GNAS","Q5JWF2","GNAS",136.16,136.16,179.9,99.2
-"bronchus: ionocytes","GNAS1","GNAS","Q5JWF2","GNAS",140.6,140.6,140.6,140.6
-"bronchus: smooth muscle cells","GNAS1","GNAS","Q5JWF2","GNAS",562.7,562.7,562.7,562.7
-"colon: distal enterocytes","GNAS1","GNAS","Q5JWF2","GNAS",264.75,264.75,397.9,71.3
-"colon: enteroendocrine cells","GNAS1","GNAS","Q5JWF2","GNAS",213.1,213.1,213.1,213.1
-"colon: intestinal goblet cells","GNAS1","GNAS","Q5JWF2","GNAS",241.6,241.6,241.6,241.6
-"colon: paneth cells","GNAS1","GNAS","Q5JWF2","GNAS",275,275,275,275
-"colon: t-cells","GNAS1","GNAS","Q5JWF2","GNAS",224.2,224.2,224.2,224.2
-"colon: undifferentiated cells","GNAS1","GNAS","Q5JWF2","GNAS",272.9667,272.966666666667,385.7,209.4
-"endometrium: ciliated cells","GNAS1","GNAS","Q5JWF2","GNAS",474.5,474.5,474.5,474.5
-"endometrium: endometrial stromal cells","GNAS1","GNAS","Q5JWF2","GNAS",535.6625,535.6625,696.1,413.2
-"endometrium: endothelial cells","GNAS1","GNAS","Q5JWF2","GNAS",671.2,671.2,725.6,616.8
-"endometrium: glandular and luminal cells","GNAS1","GNAS","Q5JWF2","GNAS",800.2909,800.290909090909,1619.9,469.4
-"endometrium: macrophages","GNAS1","GNAS","Q5JWF2","GNAS",620.5,620.5,620.5,620.5
-"endometrium: smooth muscle cells","GNAS1","GNAS","Q5JWF2","GNAS",643.9,643.9,643.9,643.9
-"endometrium: t-cells","GNAS1","GNAS","Q5JWF2","GNAS",619.6,619.6,619.6,619.6
-"esophagus: b-cells","GNAS1","GNAS","Q5JWF2","GNAS",106.2,106.2,106.2,106.2
-"esophagus: basal squamous epithelial cells","GNAS1","GNAS","Q5JWF2","GNAS",198.8,198.8,198.8,198.8
-"esophagus: endothelial cells","GNAS1","GNAS","Q5JWF2","GNAS",580.8,580.8,904.9,256.7
-"esophagus: fibroblasts","GNAS1","GNAS","Q5JWF2","GNAS",167.7,167.7,173.4,160.4
-"esophagus: macrophages","GNAS1","GNAS","Q5JWF2","GNAS",312.1,312.1,312.1,312.1
-"esophagus: plasma cells","GNAS1","GNAS","Q5JWF2","GNAS",197.5,197.5,197.5,197.5
-"esophagus: schwann cells","GNAS1","GNAS","Q5JWF2","GNAS",95.8,95.8,95.8,95.8
-"esophagus: smooth muscle cells","GNAS1","GNAS","Q5JWF2","GNAS",245.1,245.1,245.1,245.1
-"esophagus: squamous epithelial cells","GNAS1","GNAS","Q5JWF2","GNAS",243.0333,243.033333333333,254,229.4
-"esophagus: t-cells","GNAS1","GNAS","Q5JWF2","GNAS",138.7,138.7,138.7,138.7
-"eye: bipolar cells","GNAS1","GNAS","Q5JWF2","GNAS",410,410,474.8,333.1
-"eye: cone photoreceptor cells","GNAS1","GNAS","Q5JWF2","GNAS",93.5,93.5,93.5,93.5
-"eye: horizontal cells","GNAS1","GNAS","Q5JWF2","GNAS",735.2,735.2,735.2,735.2
-"eye: muller glia cells","GNAS1","GNAS","Q5JWF2","GNAS",861.625,861.625,1450.1,442.5
-"eye: rod photoreceptor cells","GNAS1","GNAS","Q5JWF2","GNAS",104.5,104.5,120.9,74.9
-"fallopian tube: ciliated cells","GNAS1","GNAS","Q5JWF2","GNAS",576.3,576.3,641.9,472
-"fallopian tube: endothelial cells","GNAS1","GNAS","Q5JWF2","GNAS",771,771,771,771
-"fallopian tube: fibroblasts","GNAS1","GNAS","Q5JWF2","GNAS",615.35,615.35,728.1,462.4
-"fallopian tube: granulocytes","GNAS1","GNAS","Q5JWF2","GNAS",616.1,616.1,616.1,616.1
-"fallopian tube: lymphatic endothelial cells","GNAS1","GNAS","Q5JWF2","GNAS",1324.55,1324.55,1666.4,982.7
-"fallopian tube: macrophages","GNAS1","GNAS","Q5JWF2","GNAS",685.45,685.45,847,523.9
-"fallopian tube: neutrophils","GNAS1","GNAS","Q5JWF2","GNAS",526.3,526.3,526.3,526.3
-"fallopian tube: plasma cells","GNAS1","GNAS","Q5JWF2","GNAS",1418.1,1418.1,1418.1,1418.1
-"fallopian tube: secretory cells","GNAS1","GNAS","Q5JWF2","GNAS",704,704,797.1,612.3
-"fallopian tube: smooth muscle cells","GNAS1","GNAS","Q5JWF2","GNAS",1050.1667,1050.16666666667,1605.4,730
-"fallopian tube: t-cells","GNAS1","GNAS","Q5JWF2","GNAS",732.95,732.95,907.2,573
-"heart muscle: cardiomyocytes","GNAS1","GNAS","Q5JWF2","GNAS",1062.68,1062.68,1261.2,973.6
-"heart muscle: endothelial cells","GNAS1","GNAS","Q5JWF2","GNAS",391.85,391.85,400.5,383.2
-"heart muscle: fibroblasts","GNAS1","GNAS","Q5JWF2","GNAS",433.3,433.3,433.3,433.3
-"heart muscle: smooth muscle cells","GNAS1","GNAS","Q5JWF2","GNAS",362.6,362.6,362.6,362.6
-"kidney: b-cells","GNAS1","GNAS","Q5JWF2","GNAS",150.8,150.8,150.8,150.8
-"kidney: collecting duct cells","GNAS1","GNAS","Q5JWF2","GNAS",233.4,233.4,233.4,233.4
-"kidney: distal tubular cells","GNAS1","GNAS","Q5JWF2","GNAS",319.6,319.6,319.6,319.6
-"kidney: macrophages","GNAS1","GNAS","Q5JWF2","GNAS",206.2,206.2,206.2,206.2
-"kidney: proximal tubular cells","GNAS1","GNAS","Q5JWF2","GNAS",109.9,109.9,166.3,55.3
-"kidney: t-cells","GNAS1","GNAS","Q5JWF2","GNAS",128.6,128.6,128.6,128.6
-"liver: b-cells","GNAS1","GNAS","Q5JWF2","GNAS",256,256,256,256
-"liver: cholangiocytes","GNAS1","GNAS","Q5JWF2","GNAS",232.8,232.8,232.8,232.8
-"liver: endothelial cells","GNAS1","GNAS","Q5JWF2","GNAS",817.5,817.5,817.5,817.5
-"liver: erythroid cells","GNAS1","GNAS","Q5JWF2","GNAS",349.6,349.6,349.6,349.6
-"liver: fibroblasts","GNAS1","GNAS","Q5JWF2","GNAS",276.3,276.3,276.3,276.3
-"liver: hepatocytes","GNAS1","GNAS","Q5JWF2","GNAS",262.5,262.5,585.6,157.5
-"liver: kupffer cells","GNAS1","GNAS","Q5JWF2","GNAS",679.425,679.425,1436.8,242.8
-"liver: plasma cells","GNAS1","GNAS","Q5JWF2","GNAS",591.3,591.3,591.3,591.3
-"liver: smooth muscle cells","GNAS1","GNAS","Q5JWF2","GNAS",375.7,375.7,375.7,375.7
-"liver: t-cells","GNAS1","GNAS","Q5JWF2","GNAS",166,166,206.2,122.4
-"lung: alveolar cells type 1","GNAS1","GNAS","Q5JWF2","GNAS",766.35,766.35,919.2,613.5
-"lung: alveolar cells type 2","GNAS1","GNAS","Q5JWF2","GNAS",771.275,771.275,858.8,725.1
-"lung: b-cells","GNAS1","GNAS","Q5JWF2","GNAS",917.5,917.5,917.5,917.5
-"lung: ciliated cells","GNAS1","GNAS","Q5JWF2","GNAS",886.6,886.6,1106.4,666.8
-"lung: club cells","GNAS1","GNAS","Q5JWF2","GNAS",827.3,827.3,827.3,827.3
-"lung: endothelial cells","GNAS1","GNAS","Q5JWF2","GNAS",611.8,611.8,905.6,369.6
-"lung: fibroblasts","GNAS1","GNAS","Q5JWF2","GNAS",564.3,564.3,564.3,564.3
-"lung: granulocytes","GNAS1","GNAS","Q5JWF2","GNAS",689.2,689.2,689.2,689.2
-"lung: macrophages","GNAS1","GNAS","Q5JWF2","GNAS",1054.2429,1054.24285714286,1531.4,610.1
-"lung: smooth muscle cells","GNAS1","GNAS","Q5JWF2","GNAS",686.6,686.6,686.6,686.6
-"lung: t-cells","GNAS1","GNAS","Q5JWF2","GNAS",552.45,552.45,658.4,446.5
-"lymph node: b-cells","GNAS1","GNAS","Q5JWF2","GNAS",181.3,181.3,199.5,150.7
-"lymph node: mixed cell types","GNAS1","GNAS","Q5JWF2","GNAS",159.8,159.8,159.8,159.8
-"lymph node: t-cells","GNAS1","GNAS","Q5JWF2","GNAS",138.7333,138.733333333333,167.4,92.8
-"ovary: endothelial cells","GNAS1","GNAS","Q5JWF2","GNAS",537.2,537.2,537.2,537.2
-"ovary: granulosa cells","GNAS1","GNAS","Q5JWF2","GNAS",456.6,456.6,456.6,456.6
-"ovary: lymphatic endothelial cells","GNAS1","GNAS","Q5JWF2","GNAS",605.6,605.6,605.6,605.6
-"ovary: mixed immune cells","GNAS1","GNAS","Q5JWF2","GNAS",609.9,609.9,609.9,609.9
-"ovary: oocytes","GNAS1","GNAS","Q5JWF2","GNAS",507.3,507.3,507.3,507.3
-"ovary: ovarian stromal cells","GNAS1","GNAS","Q5JWF2","GNAS",303.1444,303.144444444444,709.9,180.5
-"ovary: smooth muscle cells","GNAS1","GNAS","Q5JWF2","GNAS",967.3,967.3,1534.7,372.4
-"pancreas: ductal cells","GNAS1","GNAS","Q5JWF2","GNAS",257.16,257.16,380.8,171.9
-"pancreas: endothelial cells","GNAS1","GNAS","Q5JWF2","GNAS",160.3,160.3,160.3,160.3
-"pancreas: exocrine glandular cells","GNAS1","GNAS","Q5JWF2","GNAS",284.96,284.96,411.1,173.9
-"pancreas: fibroblasts","GNAS1","GNAS","Q5JWF2","GNAS",231,231,231,231
-"pancreas: macrophages","GNAS1","GNAS","Q5JWF2","GNAS",193.2,193.2,193.2,193.2
-"pancreas: mixed cell types","GNAS1","GNAS","Q5JWF2","GNAS",409.6667,409.666666666667,539.2,291.9
-"pancreas: mixed immune cells","GNAS1","GNAS","Q5JWF2","GNAS",171.3,171.3,171.3,171.3
-"pancreas: pancreatic endocrine cells","GNAS1","GNAS","Q5JWF2","GNAS",933.9,933.9,933.9,933.9
-"pbmc: b-cells","GNAS1","GNAS","Q5JWF2","GNAS",166.2,166.2,166.2,166.2
-"pbmc: dendritic cells","GNAS1","GNAS","Q5JWF2","GNAS",302.2,302.2,302.2,302.2
-"pbmc: macrophages","GNAS1","GNAS","Q5JWF2","GNAS",249.3,249.3,249.3,249.3
-"pbmc: monocytes","GNAS1","GNAS","Q5JWF2","GNAS",232.4,232.4,232.4,232.4
-"pbmc: nk-cells","GNAS1","GNAS","Q5JWF2","GNAS",144.1,144.1,144.1,144.1
-"pbmc: platelets","GNAS1","GNAS","Q5JWF2","GNAS",779.9,779.9,779.9,779.9
-"pbmc: t-cells","GNAS1","GNAS","Q5JWF2","GNAS",162.8,162.8,170.7,154.6
-"placenta: cytotrophoblasts","GNAS1","GNAS","Q5JWF2","GNAS",709.4571,709.457142857143,1088.2,401.6
-"placenta: endothelial cells","GNAS1","GNAS","Q5JWF2","GNAS",347.4,347.4,347.4,347.4
-"placenta: extravillous trophoblasts","GNAS1","GNAS","Q5JWF2","GNAS",270.2,270.2,375.3,129.4
-"placenta: fibroblasts","GNAS1","GNAS","Q5JWF2","GNAS",650.1333,650.133333333333,1210,278.7
-"placenta: hofbauer cells","GNAS1","GNAS","Q5JWF2","GNAS",316.5333,316.533333333333,390,208.8
-"placenta: mixed immune cells","GNAS1","GNAS","Q5JWF2","GNAS",280.3,280.3,315.3,245.3
-"placenta: smooth muscle cells","GNAS1","GNAS","Q5JWF2","GNAS",198.5667,198.566666666667,248.9,164.9
-"placenta: syncytiotrophoblasts","GNAS1","GNAS","Q5JWF2","GNAS",1226.8,1226.8,1226.8,1226.8
-"placenta: t-cells","GNAS1","GNAS","Q5JWF2","GNAS",188.9,188.9,188.9,188.9
-"prostate: basal prostatic cells","GNAS1","GNAS","Q5JWF2","GNAS",447.7,447.7,485.7,409.7
-"prostate: club cells","GNAS1","GNAS","Q5JWF2","GNAS",494.7,494.7,494.7,494.7
-"prostate: endothelial cells","GNAS1","GNAS","Q5JWF2","GNAS",495.75,495.75,528,463.5
-"prostate: fibroblasts","GNAS1","GNAS","Q5JWF2","GNAS",440.2,440.2,440.2,440.2
-"prostate: macrophages","GNAS1","GNAS","Q5JWF2","GNAS",618.9,618.9,618.9,618.9
-"prostate: mixed cell types","GNAS1","GNAS","Q5JWF2","GNAS",747.5667,747.566666666667,821.8,669.3
-"prostate: prostatic glandular cells","GNAS1","GNAS","Q5JWF2","GNAS",507.8,507.8,558.6,457
-"prostate: smooth muscle cells","GNAS1","GNAS","Q5JWF2","GNAS",733.5,733.5,733.5,733.5
-"prostate: t-cells","GNAS1","GNAS","Q5JWF2","GNAS",484.95,484.95,549.6,420.3
-"rectum: distal enterocytes","GNAS1","GNAS","Q5JWF2","GNAS",292.7,292.7,292.7,292.7
-"rectum: enteroendocrine cells","GNAS1","GNAS","Q5JWF2","GNAS",452.8,452.8,452.8,452.8
-"rectum: intestinal goblet cells","GNAS1","GNAS","Q5JWF2","GNAS",287.4,287.4,316.3,243.1
-"rectum: mixed immune cells","GNAS1","GNAS","Q5JWF2","GNAS",258,258,258,258
-"rectum: paneth cells","GNAS1","GNAS","Q5JWF2","GNAS",262.8,262.8,262.8,262.8
-"rectum: undifferentiated cells","GNAS1","GNAS","Q5JWF2","GNAS",289.45,289.45,347.9,231
-"salivary gland: b-cells","GNAS1","GNAS","Q5JWF2","GNAS",621,621,641.1,600.9
-"salivary gland: endothelial cells","GNAS1","GNAS","Q5JWF2","GNAS",655.4,655.4,655.4,655.4
-"salivary gland: fibroblasts","GNAS1","GNAS","Q5JWF2","GNAS",505.4,505.4,528.3,481.8
-"salivary gland: macrophages","GNAS1","GNAS","Q5JWF2","GNAS",574.9,574.9,599.9,549.9
-"salivary gland: mixed immune cells","GNAS1","GNAS","Q5JWF2","GNAS",573.7,573.7,573.7,573.7
-"salivary gland: mucus glandular cells","GNAS1","GNAS","Q5JWF2","GNAS",729.75,729.75,917.3,542.2
-"salivary gland: plasma cells","GNAS1","GNAS","Q5JWF2","GNAS",667.5,667.5,667.5,667.5
-"salivary gland: salivary duct cells","GNAS1","GNAS","Q5JWF2","GNAS",531.1,531.1,531.1,531.1
-"salivary gland: serous glandular cells","GNAS1","GNAS","Q5JWF2","GNAS",1187.5714,1187.57142857143,2238.7,525
-"salivary gland: smooth muscle cells","GNAS1","GNAS","Q5JWF2","GNAS",820.95,820.95,929.7,712.2
-"salivary gland: t-cells","GNAS1","GNAS","Q5JWF2","GNAS",475.05,475.05,478.7,471.4
-"skeletal muscle: endothelial cells","GNAS1","GNAS","Q5JWF2","GNAS",721.1,721.1,815.7,537.1
-"skeletal muscle: fibroblasts","GNAS1","GNAS","Q5JWF2","GNAS",782.8333,782.833333333333,1521.2,380.2
-"skeletal muscle: macrophages","GNAS1","GNAS","Q5JWF2","GNAS",598.3,598.3,755,441.6
-"skeletal muscle: mixed cell types","GNAS1","GNAS","Q5JWF2","GNAS",2216.9,2216.9,3405.5,1028.3
-"skeletal muscle: skeletal myocytes","GNAS1","GNAS","Q5JWF2","GNAS",1120.2,1120.2,1120.2,1120.2
-"skeletal muscle: smooth muscle cells","GNAS1","GNAS","Q5JWF2","GNAS",532.4,532.4,534.9,529.9
-"skeletal muscle: t-cells","GNAS1","GNAS","Q5JWF2","GNAS",545.2,545.2,545.2,545.2
-"skin: b-cells","GNAS1","GNAS","Q5JWF2","GNAS",464.1,464.1,464.1,464.1
-"skin: basal keratinocytes","GNAS1","GNAS","Q5JWF2","GNAS",122.6,122.6,122.6,122.6
-"skin: endothelial cells","GNAS1","GNAS","Q5JWF2","GNAS",387.4,387.4,640.3,228.8
-"skin: fibroblasts","GNAS1","GNAS","Q5JWF2","GNAS",203.85,203.85,266.3,168
-"skin: granulocytes","GNAS1","GNAS","Q5JWF2","GNAS",221.6,221.6,221.6,221.6
-"skin: langerhans cells","GNAS1","GNAS","Q5JWF2","GNAS",429.2,429.2,487.3,371.1
-"skin: macrophages","GNAS1","GNAS","Q5JWF2","GNAS",314.2,314.2,314.2,314.2
-"skin: melanocytes","GNAS1","GNAS","Q5JWF2","GNAS",192.4,192.4,192.4,192.4
-"skin: smooth muscle cells","GNAS1","GNAS","Q5JWF2","GNAS",190.5,190.5,244.1,159.3
-"skin: suprabasal keratinocytes","GNAS1","GNAS","Q5JWF2","GNAS",127.5,127.5,127.5,127.5
-"skin: t-cells","GNAS1","GNAS","Q5JWF2","GNAS",240.1,240.1,240.1,240.1
-"small intestine: enteroendocrine cells","GNAS1","GNAS","Q5JWF2","GNAS",281.5,281.5,281.5,281.5
-"small intestine: intestinal goblet cells","GNAS1","GNAS","Q5JWF2","GNAS",172.65,172.65,256.7,88.6
-"small intestine: mixed immune cells","GNAS1","GNAS","Q5JWF2","GNAS",48.3,48.3,48.3,48.3
-"small intestine: paneth cells","GNAS1","GNAS","Q5JWF2","GNAS",169.2,169.2,169.2,169.2
-"small intestine: proximal enterocytes","GNAS1","GNAS","Q5JWF2","GNAS",286.24,286.24,403.8,209.1
-"small intestine: undifferentiated cells","GNAS1","GNAS","Q5JWF2","GNAS",191.0333,191.033333333333,270.9,134.4
-"spleen: b-cells","GNAS1","GNAS","Q5JWF2","GNAS",141.8,141.8,154.8,128.8
-"spleen: macrophages","GNAS1","GNAS","Q5JWF2","GNAS",170.4,170.4,170.4,170.4
-"spleen: plasma cells","GNAS1","GNAS","Q5JWF2","GNAS",224.2,224.2,224.2,224.2
-"spleen: t-cells","GNAS1","GNAS","Q5JWF2","GNAS",123.98,123.98,143.5,88
-"stomach: b-cells","GNAS1","GNAS","Q5JWF2","GNAS",152.7,152.7,152.7,152.7
-"stomach: fibroblasts","GNAS1","GNAS","Q5JWF2","GNAS",136.9,136.9,136.9,136.9
-"stomach: gastric mucus-secreting cells","GNAS1","GNAS","Q5JWF2","GNAS",177.5,177.5,177.5,177.5
-"stomach: macrophages","GNAS1","GNAS","Q5JWF2","GNAS",128.6,128.6,128.6,128.6
-"stomach: plasma cells","GNAS1","GNAS","Q5JWF2","GNAS",258.4,258.4,258.4,258.4
-"stomach: t-cells","GNAS1","GNAS","Q5JWF2","GNAS",196.8,196.8,254.5,163.4
-"testis: early spermatids","GNAS1","GNAS","Q5JWF2","GNAS",686.2333,686.233333333333,820.9,555.3
-"testis: endothelial cells","GNAS1","GNAS","Q5JWF2","GNAS",376,376,376,376
-"testis: late spermatids","GNAS1","GNAS","Q5JWF2","GNAS",1639.7714,1639.77142857143,2757.5,720.4
-"testis: leydig cells","GNAS1","GNAS","Q5JWF2","GNAS",257.2,257.2,257.2,257.2
-"testis: macrophages","GNAS1","GNAS","Q5JWF2","GNAS",345.9,345.9,345.9,345.9
-"testis: peritubular cells","GNAS1","GNAS","Q5JWF2","GNAS",190.8,190.8,190.8,190.8
-"testis: sertoli cells","GNAS1","GNAS","Q5JWF2","GNAS",247.5,247.5,247.5,247.5
-"testis: spermatocytes","GNAS1","GNAS","Q5JWF2","GNAS",302.7667,302.766666666667,812.9,27.2
-"testis: spermatogonia","GNAS1","GNAS","Q5JWF2","GNAS",96.3,96.3,171,21.6
-"thymus: b-cells","GNAS1","GNAS","Q5JWF2","GNAS",587.8,587.8,629.2,546.4
-"thymus: endothelial cells","GNAS1","GNAS","Q5JWF2","GNAS",833.5,833.5,894.4,765.7
-"thymus: fibroblasts","GNAS1","GNAS","Q5JWF2","GNAS",551.2667,551.266666666667,610.6,519.2
-"thymus: macrophages","GNAS1","GNAS","Q5JWF2","GNAS",573.9,573.9,573.9,573.9
-"thymus: mesothelial cells","GNAS1","GNAS","Q5JWF2","GNAS",679.6,679.6,679.6,679.6
-"thymus: plasma cells","GNAS1","GNAS","Q5JWF2","GNAS",1151.4,1151.4,1170.2,1122.4
-"thymus: smooth muscle cells","GNAS1","GNAS","Q5JWF2","GNAS",818.6667,818.666666666667,1007.4,590
-"thymus: t-cells","GNAS1","GNAS","Q5JWF2","GNAS",531.55,531.55,586,499.5
-"tongue: basal keratinocytes","GNAS1","GNAS","Q5JWF2","GNAS",523.84,523.84,646.1,436.5
-"tongue: endothelial cells","GNAS1","GNAS","Q5JWF2","GNAS",523.9,523.9,631.4,416.4
-"tongue: granulocytes","GNAS1","GNAS","Q5JWF2","GNAS",354.1,354.1,354.1,354.1
-"tongue: macrophages","GNAS1","GNAS","Q5JWF2","GNAS",659.7,659.7,659.7,659.7
-"tongue: serous glandular cells","GNAS1","GNAS","Q5JWF2","GNAS",813.1,813.1,813.1,813.1
-"tongue: smooth muscle cells","GNAS1","GNAS","Q5JWF2","GNAS",520.3,520.3,520.3,520.3
-"tongue: suprabasal keratinocytes","GNAS1","GNAS","Q5JWF2","GNAS",762.3333,762.333333333333,985.3,640
-"tongue: t-cells","GNAS1","GNAS","Q5JWF2","GNAS",503.45,503.45,505.6,501.3
-"vascular: endothelial cells","GNAS1","GNAS","Q5JWF2","GNAS",847.4,847.4,1008.6,700.6
-"vascular: fibroblasts","GNAS1","GNAS","Q5JWF2","GNAS",570.85,570.85,772.9,415.1
-"vascular: macrophages","GNAS1","GNAS","Q5JWF2","GNAS",625.05,625.05,677.7,572.4
-"vascular: schwann cells","GNAS1","GNAS","Q5JWF2","GNAS",324.9,324.9,324.9,324.9
-"vascular: smooth muscle cells","GNAS1","GNAS","Q5JWF2","GNAS",831.3333,831.333333333333,1151.2,617.5
-"vascular: t-cells","GNAS1","GNAS","Q5JWF2","GNAS",447,447,447,447
+"adipose tissue: adipocytes","GNASL","GNAS","P63092","GNAS",948.4,948.4,948.4,948.4
+"adipose tissue: b-cells","GNASL","GNAS","P63092","GNAS",902.5,902.5,902.5,902.5
+"adipose tissue: dendritic cells","GNASL","GNAS","P63092","GNAS",899.8,899.8,899.8,899.8
+"adipose tissue: fibroblasts","GNASL","GNAS","P63092","GNAS",872.35,872.35,916.7,801.5
+"adipose tissue: macrophages","GNASL","GNAS","P63092","GNAS",942.4667,942.466666666667,1276.8,771.1
+"adipose tissue: monocytes","GNASL","GNAS","P63092","GNAS",575.9,575.9,575.9,575.9
+"adipose tissue: nk-cells","GNASL","GNAS","P63092","GNAS",546.3,546.3,655.8,436.8
+"adipose tissue: schwann cells","GNASL","GNAS","P63092","GNAS",1342.9,1342.9,1342.9,1342.9
+"adipose tissue: smooth muscle cells","GNASL","GNAS","P63092","GNAS",821.9,821.9,821.9,821.9
+"adipose tissue: t-cells","GNASL","GNAS","P63092","GNAS",912.3429,912.342857142857,1236.2,564.5
+"bone marrow: b-cells","GNASL","GNAS","P63092","GNAS",105.9,105.9,108,103.8
+"bone marrow: erythroid cells","GNASL","GNAS","P63092","GNAS",129.5,129.5,129.5,129.5
+"bone marrow: macrophages","GNASL","GNAS","P63092","GNAS",156.1,156.1,156.1,156.1
+"bone marrow: plasma cells","GNASL","GNAS","P63092","GNAS",164.6,164.6,164.6,164.6
+"bone marrow: t-cells","GNASL","GNAS","P63092","GNAS",86.98,86.98,113.9,66.5
+"brain: astrocytes","GNASL","GNAS","P63092","GNAS",182.1,182.1,182.1,182.1
+"brain: excitatory neurons","GNASL","GNAS","P63092","GNAS",216.2885,216.288461538462,327.9,138.8
+"brain: inhibitory neurons","GNASL","GNAS","P63092","GNAS",423.2643,423.264285714286,848.1,277.1
+"brain: microglial cells","GNASL","GNAS","P63092","GNAS",225.4,225.4,225.4,225.4
+"brain: oligodendrocyte precursor cells","GNASL","GNAS","P63092","GNAS",182.5,182.5,182.5,182.5
+"brain: oligodendrocytes","GNASL","GNAS","P63092","GNAS",150.95,150.95,157.6,144.3
+"breast: adipocytes","GNASL","GNAS","P63092","GNAS",835.5,835.5,1182.1,471.4
+"breast: breast glandular cells","GNASL","GNAS","P63092","GNAS",532.6429,532.642857142857,961.2,272.4
+"breast: breast myoepithelial cells","GNASL","GNAS","P63092","GNAS",846.1,846.1,846.1,846.1
+"breast: endothelial cells","GNASL","GNAS","P63092","GNAS",1580,1580,1580,1580
+"breast: fibroblasts","GNASL","GNAS","P63092","GNAS",423.0333,423.033333333333,559.8,192
+"breast: macrophages","GNASL","GNAS","P63092","GNAS",1015.5667,1015.56666666667,1072.7,930.7
+"breast: smooth muscle cells","GNASL","GNAS","P63092","GNAS",881.4,881.4,881.4,881.4
+"breast: t-cells","GNASL","GNAS","P63092","GNAS",627.96,627.96,944.6,384.2
+"bronchus: basal respiratory cells","GNASL","GNAS","P63092","GNAS",120.62,120.62,145.6,95
+"bronchus: ciliated cells","GNASL","GNAS","P63092","GNAS",143.4333,143.433333333333,170.2,109.9
+"bronchus: club cells","GNASL","GNAS","P63092","GNAS",136.16,136.16,179.9,99.2
+"bronchus: ionocytes","GNASL","GNAS","P63092","GNAS",140.6,140.6,140.6,140.6
+"bronchus: smooth muscle cells","GNASL","GNAS","P63092","GNAS",562.7,562.7,562.7,562.7
+"colon: distal enterocytes","GNASL","GNAS","P63092","GNAS",264.75,264.75,397.9,71.3
+"colon: enteroendocrine cells","GNASL","GNAS","P63092","GNAS",213.1,213.1,213.1,213.1
+"colon: intestinal goblet cells","GNASL","GNAS","P63092","GNAS",241.6,241.6,241.6,241.6
+"colon: paneth cells","GNASL","GNAS","P63092","GNAS",275,275,275,275
+"colon: t-cells","GNASL","GNAS","P63092","GNAS",224.2,224.2,224.2,224.2
+"colon: undifferentiated cells","GNASL","GNAS","P63092","GNAS",272.9667,272.966666666667,385.7,209.4
+"endometrium: ciliated cells","GNASL","GNAS","P63092","GNAS",474.5,474.5,474.5,474.5
+"endometrium: endometrial stromal cells","GNASL","GNAS","P63092","GNAS",535.6625,535.6625,696.1,413.2
+"endometrium: endothelial cells","GNASL","GNAS","P63092","GNAS",671.2,671.2,725.6,616.8
+"endometrium: glandular and luminal cells","GNASL","GNAS","P63092","GNAS",800.2909,800.290909090909,1619.9,469.4
+"endometrium: macrophages","GNASL","GNAS","P63092","GNAS",620.5,620.5,620.5,620.5
+"endometrium: smooth muscle cells","GNASL","GNAS","P63092","GNAS",643.9,643.9,643.9,643.9
+"endometrium: t-cells","GNASL","GNAS","P63092","GNAS",619.6,619.6,619.6,619.6
+"esophagus: b-cells","GNASL","GNAS","P63092","GNAS",106.2,106.2,106.2,106.2
+"esophagus: basal squamous epithelial cells","GNASL","GNAS","P63092","GNAS",198.8,198.8,198.8,198.8
+"esophagus: endothelial cells","GNASL","GNAS","P63092","GNAS",580.8,580.8,904.9,256.7
+"esophagus: fibroblasts","GNASL","GNAS","P63092","GNAS",167.7,167.7,173.4,160.4
+"esophagus: macrophages","GNASL","GNAS","P63092","GNAS",312.1,312.1,312.1,312.1
+"esophagus: plasma cells","GNASL","GNAS","P63092","GNAS",197.5,197.5,197.5,197.5
+"esophagus: schwann cells","GNASL","GNAS","P63092","GNAS",95.8,95.8,95.8,95.8
+"esophagus: smooth muscle cells","GNASL","GNAS","P63092","GNAS",245.1,245.1,245.1,245.1
+"esophagus: squamous epithelial cells","GNASL","GNAS","P63092","GNAS",243.0333,243.033333333333,254,229.4
+"esophagus: t-cells","GNASL","GNAS","P63092","GNAS",138.7,138.7,138.7,138.7
+"eye: bipolar cells","GNASL","GNAS","P63092","GNAS",410,410,474.8,333.1
+"eye: cone photoreceptor cells","GNASL","GNAS","P63092","GNAS",93.5,93.5,93.5,93.5
+"eye: horizontal cells","GNASL","GNAS","P63092","GNAS",735.2,735.2,735.2,735.2
+"eye: muller glia cells","GNASL","GNAS","P63092","GNAS",861.625,861.625,1450.1,442.5
+"eye: rod photoreceptor cells","GNASL","GNAS","P63092","GNAS",104.5,104.5,120.9,74.9
+"fallopian tube: ciliated cells","GNASL","GNAS","P63092","GNAS",576.3,576.3,641.9,472
+"fallopian tube: endothelial cells","GNASL","GNAS","P63092","GNAS",771,771,771,771
+"fallopian tube: fibroblasts","GNASL","GNAS","P63092","GNAS",615.35,615.35,728.1,462.4
+"fallopian tube: granulocytes","GNASL","GNAS","P63092","GNAS",616.1,616.1,616.1,616.1
+"fallopian tube: lymphatic endothelial cells","GNASL","GNAS","P63092","GNAS",1324.55,1324.55,1666.4,982.7
+"fallopian tube: macrophages","GNASL","GNAS","P63092","GNAS",685.45,685.45,847,523.9
+"fallopian tube: neutrophils","GNASL","GNAS","P63092","GNAS",526.3,526.3,526.3,526.3
+"fallopian tube: plasma cells","GNASL","GNAS","P63092","GNAS",1418.1,1418.1,1418.1,1418.1
+"fallopian tube: secretory cells","GNASL","GNAS","P63092","GNAS",704,704,797.1,612.3
+"fallopian tube: smooth muscle cells","GNASL","GNAS","P63092","GNAS",1050.1667,1050.16666666667,1605.4,730
+"fallopian tube: t-cells","GNASL","GNAS","P63092","GNAS",732.95,732.95,907.2,573
+"heart muscle: cardiomyocytes","GNASL","GNAS","P63092","GNAS",1062.68,1062.68,1261.2,973.6
+"heart muscle: endothelial cells","GNASL","GNAS","P63092","GNAS",391.85,391.85,400.5,383.2
+"heart muscle: fibroblasts","GNASL","GNAS","P63092","GNAS",433.3,433.3,433.3,433.3
+"heart muscle: smooth muscle cells","GNASL","GNAS","P63092","GNAS",362.6,362.6,362.6,362.6
+"kidney: b-cells","GNASL","GNAS","P63092","GNAS",150.8,150.8,150.8,150.8
+"kidney: collecting duct cells","GNASL","GNAS","P63092","GNAS",233.4,233.4,233.4,233.4
+"kidney: distal tubular cells","GNASL","GNAS","P63092","GNAS",319.6,319.6,319.6,319.6
+"kidney: macrophages","GNASL","GNAS","P63092","GNAS",206.2,206.2,206.2,206.2
+"kidney: proximal tubular cells","GNASL","GNAS","P63092","GNAS",109.9,109.9,166.3,55.3
+"kidney: t-cells","GNASL","GNAS","P63092","GNAS",128.6,128.6,128.6,128.6
+"liver: b-cells","GNASL","GNAS","P63092","GNAS",256,256,256,256
+"liver: cholangiocytes","GNASL","GNAS","P63092","GNAS",232.8,232.8,232.8,232.8
+"liver: endothelial cells","GNASL","GNAS","P63092","GNAS",817.5,817.5,817.5,817.5
+"liver: erythroid cells","GNASL","GNAS","P63092","GNAS",349.6,349.6,349.6,349.6
+"liver: fibroblasts","GNASL","GNAS","P63092","GNAS",276.3,276.3,276.3,276.3
+"liver: hepatocytes","GNASL","GNAS","P63092","GNAS",262.5,262.5,585.6,157.5
+"liver: kupffer cells","GNASL","GNAS","P63092","GNAS",679.425,679.425,1436.8,242.8
+"liver: plasma cells","GNASL","GNAS","P63092","GNAS",591.3,591.3,591.3,591.3
+"liver: smooth muscle cells","GNASL","GNAS","P63092","GNAS",375.7,375.7,375.7,375.7
+"liver: t-cells","GNASL","GNAS","P63092","GNAS",166,166,206.2,122.4
+"lung: alveolar cells type 1","GNASL","GNAS","P63092","GNAS",766.35,766.35,919.2,613.5
+"lung: alveolar cells type 2","GNASL","GNAS","P63092","GNAS",771.275,771.275,858.8,725.1
+"lung: b-cells","GNASL","GNAS","P63092","GNAS",917.5,917.5,917.5,917.5
+"lung: ciliated cells","GNASL","GNAS","P63092","GNAS",886.6,886.6,1106.4,666.8
+"lung: club cells","GNASL","GNAS","P63092","GNAS",827.3,827.3,827.3,827.3
+"lung: endothelial cells","GNASL","GNAS","P63092","GNAS",611.8,611.8,905.6,369.6
+"lung: fibroblasts","GNASL","GNAS","P63092","GNAS",564.3,564.3,564.3,564.3
+"lung: granulocytes","GNASL","GNAS","P63092","GNAS",689.2,689.2,689.2,689.2
+"lung: macrophages","GNASL","GNAS","P63092","GNAS",1054.2429,1054.24285714286,1531.4,610.1
+"lung: smooth muscle cells","GNASL","GNAS","P63092","GNAS",686.6,686.6,686.6,686.6
+"lung: t-cells","GNASL","GNAS","P63092","GNAS",552.45,552.45,658.4,446.5
+"lymph node: b-cells","GNASL","GNAS","P63092","GNAS",181.3,181.3,199.5,150.7
+"lymph node: mixed cell types","GNASL","GNAS","P63092","GNAS",159.8,159.8,159.8,159.8
+"lymph node: t-cells","GNASL","GNAS","P63092","GNAS",138.7333,138.733333333333,167.4,92.8
+"ovary: endothelial cells","GNASL","GNAS","P63092","GNAS",537.2,537.2,537.2,537.2
+"ovary: granulosa cells","GNASL","GNAS","P63092","GNAS",456.6,456.6,456.6,456.6
+"ovary: lymphatic endothelial cells","GNASL","GNAS","P63092","GNAS",605.6,605.6,605.6,605.6
+"ovary: mixed immune cells","GNASL","GNAS","P63092","GNAS",609.9,609.9,609.9,609.9
+"ovary: oocytes","GNASL","GNAS","P63092","GNAS",507.3,507.3,507.3,507.3
+"ovary: ovarian stromal cells","GNASL","GNAS","P63092","GNAS",303.1444,303.144444444444,709.9,180.5
+"ovary: smooth muscle cells","GNASL","GNAS","P63092","GNAS",967.3,967.3,1534.7,372.4
+"pancreas: ductal cells","GNASL","GNAS","P63092","GNAS",257.16,257.16,380.8,171.9
+"pancreas: endothelial cells","GNASL","GNAS","P63092","GNAS",160.3,160.3,160.3,160.3
+"pancreas: exocrine glandular cells","GNASL","GNAS","P63092","GNAS",284.96,284.96,411.1,173.9
+"pancreas: fibroblasts","GNASL","GNAS","P63092","GNAS",231,231,231,231
+"pancreas: macrophages","GNASL","GNAS","P63092","GNAS",193.2,193.2,193.2,193.2
+"pancreas: mixed cell types","GNASL","GNAS","P63092","GNAS",409.6667,409.666666666667,539.2,291.9
+"pancreas: mixed immune cells","GNASL","GNAS","P63092","GNAS",171.3,171.3,171.3,171.3
+"pancreas: pancreatic endocrine cells","GNASL","GNAS","P63092","GNAS",933.9,933.9,933.9,933.9
+"pbmc: b-cells","GNASL","GNAS","P63092","GNAS",166.2,166.2,166.2,166.2
+"pbmc: dendritic cells","GNASL","GNAS","P63092","GNAS",302.2,302.2,302.2,302.2
+"pbmc: macrophages","GNASL","GNAS","P63092","GNAS",249.3,249.3,249.3,249.3
+"pbmc: monocytes","GNASL","GNAS","P63092","GNAS",232.4,232.4,232.4,232.4
+"pbmc: nk-cells","GNASL","GNAS","P63092","GNAS",144.1,144.1,144.1,144.1
+"pbmc: platelets","GNASL","GNAS","P63092","GNAS",779.9,779.9,779.9,779.9
+"pbmc: t-cells","GNASL","GNAS","P63092","GNAS",162.8,162.8,170.7,154.6
+"placenta: cytotrophoblasts","GNASL","GNAS","P63092","GNAS",709.4571,709.457142857143,1088.2,401.6
+"placenta: endothelial cells","GNASL","GNAS","P63092","GNAS",347.4,347.4,347.4,347.4
+"placenta: extravillous trophoblasts","GNASL","GNAS","P63092","GNAS",270.2,270.2,375.3,129.4
+"placenta: fibroblasts","GNASL","GNAS","P63092","GNAS",650.1333,650.133333333333,1210,278.7
+"placenta: hofbauer cells","GNASL","GNAS","P63092","GNAS",316.5333,316.533333333333,390,208.8
+"placenta: mixed immune cells","GNASL","GNAS","P63092","GNAS",280.3,280.3,315.3,245.3
+"placenta: smooth muscle cells","GNASL","GNAS","P63092","GNAS",198.5667,198.566666666667,248.9,164.9
+"placenta: syncytiotrophoblasts","GNASL","GNAS","P63092","GNAS",1226.8,1226.8,1226.8,1226.8
+"placenta: t-cells","GNASL","GNAS","P63092","GNAS",188.9,188.9,188.9,188.9
+"prostate: basal prostatic cells","GNASL","GNAS","P63092","GNAS",447.7,447.7,485.7,409.7
+"prostate: club cells","GNASL","GNAS","P63092","GNAS",494.7,494.7,494.7,494.7
+"prostate: endothelial cells","GNASL","GNAS","P63092","GNAS",495.75,495.75,528,463.5
+"prostate: fibroblasts","GNASL","GNAS","P63092","GNAS",440.2,440.2,440.2,440.2
+"prostate: macrophages","GNASL","GNAS","P63092","GNAS",618.9,618.9,618.9,618.9
+"prostate: mixed cell types","GNASL","GNAS","P63092","GNAS",747.5667,747.566666666667,821.8,669.3
+"prostate: prostatic glandular cells","GNASL","GNAS","P63092","GNAS",507.8,507.8,558.6,457
+"prostate: smooth muscle cells","GNASL","GNAS","P63092","GNAS",733.5,733.5,733.5,733.5
+"prostate: t-cells","GNASL","GNAS","P63092","GNAS",484.95,484.95,549.6,420.3
+"rectum: distal enterocytes","GNASL","GNAS","P63092","GNAS",292.7,292.7,292.7,292.7
+"rectum: enteroendocrine cells","GNASL","GNAS","P63092","GNAS",452.8,452.8,452.8,452.8
+"rectum: intestinal goblet cells","GNASL","GNAS","P63092","GNAS",287.4,287.4,316.3,243.1
+"rectum: mixed immune cells","GNASL","GNAS","P63092","GNAS",258,258,258,258
+"rectum: paneth cells","GNASL","GNAS","P63092","GNAS",262.8,262.8,262.8,262.8
+"rectum: undifferentiated cells","GNASL","GNAS","P63092","GNAS",289.45,289.45,347.9,231
+"salivary gland: b-cells","GNASL","GNAS","P63092","GNAS",621,621,641.1,600.9
+"salivary gland: endothelial cells","GNASL","GNAS","P63092","GNAS",655.4,655.4,655.4,655.4
+"salivary gland: fibroblasts","GNASL","GNAS","P63092","GNAS",505.4,505.4,528.3,481.8
+"salivary gland: macrophages","GNASL","GNAS","P63092","GNAS",574.9,574.9,599.9,549.9
+"salivary gland: mixed immune cells","GNASL","GNAS","P63092","GNAS",573.7,573.7,573.7,573.7
+"salivary gland: mucus glandular cells","GNASL","GNAS","P63092","GNAS",729.75,729.75,917.3,542.2
+"salivary gland: plasma cells","GNASL","GNAS","P63092","GNAS",667.5,667.5,667.5,667.5
+"salivary gland: salivary duct cells","GNASL","GNAS","P63092","GNAS",531.1,531.1,531.1,531.1
+"salivary gland: serous glandular cells","GNASL","GNAS","P63092","GNAS",1187.5714,1187.57142857143,2238.7,525
+"salivary gland: smooth muscle cells","GNASL","GNAS","P63092","GNAS",820.95,820.95,929.7,712.2
+"salivary gland: t-cells","GNASL","GNAS","P63092","GNAS",475.05,475.05,478.7,471.4
+"skeletal muscle: endothelial cells","GNASL","GNAS","P63092","GNAS",721.1,721.1,815.7,537.1
+"skeletal muscle: fibroblasts","GNASL","GNAS","P63092","GNAS",782.8333,782.833333333333,1521.2,380.2
+"skeletal muscle: macrophages","GNASL","GNAS","P63092","GNAS",598.3,598.3,755,441.6
+"skeletal muscle: mixed cell types","GNASL","GNAS","P63092","GNAS",2216.9,2216.9,3405.5,1028.3
+"skeletal muscle: skeletal myocytes","GNASL","GNAS","P63092","GNAS",1120.2,1120.2,1120.2,1120.2
+"skeletal muscle: smooth muscle cells","GNASL","GNAS","P63092","GNAS",532.4,532.4,534.9,529.9
+"skeletal muscle: t-cells","GNASL","GNAS","P63092","GNAS",545.2,545.2,545.2,545.2
+"skin: b-cells","GNASL","GNAS","P63092","GNAS",464.1,464.1,464.1,464.1
+"skin: basal keratinocytes","GNASL","GNAS","P63092","GNAS",122.6,122.6,122.6,122.6
+"skin: endothelial cells","GNASL","GNAS","P63092","GNAS",387.4,387.4,640.3,228.8
+"skin: fibroblasts","GNASL","GNAS","P63092","GNAS",203.85,203.85,266.3,168
+"skin: granulocytes","GNASL","GNAS","P63092","GNAS",221.6,221.6,221.6,221.6
+"skin: langerhans cells","GNASL","GNAS","P63092","GNAS",429.2,429.2,487.3,371.1
+"skin: macrophages","GNASL","GNAS","P63092","GNAS",314.2,314.2,314.2,314.2
+"skin: melanocytes","GNASL","GNAS","P63092","GNAS",192.4,192.4,192.4,192.4
+"skin: smooth muscle cells","GNASL","GNAS","P63092","GNAS",190.5,190.5,244.1,159.3
+"skin: suprabasal keratinocytes","GNASL","GNAS","P63092","GNAS",127.5,127.5,127.5,127.5
+"skin: t-cells","GNASL","GNAS","P63092","GNAS",240.1,240.1,240.1,240.1
+"small intestine: enteroendocrine cells","GNASL","GNAS","P63092","GNAS",281.5,281.5,281.5,281.5
+"small intestine: intestinal goblet cells","GNASL","GNAS","P63092","GNAS",172.65,172.65,256.7,88.6
+"small intestine: mixed immune cells","GNASL","GNAS","P63092","GNAS",48.3,48.3,48.3,48.3
+"small intestine: paneth cells","GNASL","GNAS","P63092","GNAS",169.2,169.2,169.2,169.2
+"small intestine: proximal enterocytes","GNASL","GNAS","P63092","GNAS",286.24,286.24,403.8,209.1
+"small intestine: undifferentiated cells","GNASL","GNAS","P63092","GNAS",191.0333,191.033333333333,270.9,134.4
+"spleen: b-cells","GNASL","GNAS","P63092","GNAS",141.8,141.8,154.8,128.8
+"spleen: macrophages","GNASL","GNAS","P63092","GNAS",170.4,170.4,170.4,170.4
+"spleen: plasma cells","GNASL","GNAS","P63092","GNAS",224.2,224.2,224.2,224.2
+"spleen: t-cells","GNASL","GNAS","P63092","GNAS",123.98,123.98,143.5,88
+"stomach: b-cells","GNASL","GNAS","P63092","GNAS",152.7,152.7,152.7,152.7
+"stomach: fibroblasts","GNASL","GNAS","P63092","GNAS",136.9,136.9,136.9,136.9
+"stomach: gastric mucus-secreting cells","GNASL","GNAS","P63092","GNAS",177.5,177.5,177.5,177.5
+"stomach: macrophages","GNASL","GNAS","P63092","GNAS",128.6,128.6,128.6,128.6
+"stomach: plasma cells","GNASL","GNAS","P63092","GNAS",258.4,258.4,258.4,258.4
+"stomach: t-cells","GNASL","GNAS","P63092","GNAS",196.8,196.8,254.5,163.4
+"testis: early spermatids","GNASL","GNAS","P63092","GNAS",686.2333,686.233333333333,820.9,555.3
+"testis: endothelial cells","GNASL","GNAS","P63092","GNAS",376,376,376,376
+"testis: late spermatids","GNASL","GNAS","P63092","GNAS",1639.7714,1639.77142857143,2757.5,720.4
+"testis: leydig cells","GNASL","GNAS","P63092","GNAS",257.2,257.2,257.2,257.2
+"testis: macrophages","GNASL","GNAS","P63092","GNAS",345.9,345.9,345.9,345.9
+"testis: peritubular cells","GNASL","GNAS","P63092","GNAS",190.8,190.8,190.8,190.8
+"testis: sertoli cells","GNASL","GNAS","P63092","GNAS",247.5,247.5,247.5,247.5
+"testis: spermatocytes","GNASL","GNAS","P63092","GNAS",302.7667,302.766666666667,812.9,27.2
+"testis: spermatogonia","GNASL","GNAS","P63092","GNAS",96.3,96.3,171,21.6
+"thymus: b-cells","GNASL","GNAS","P63092","GNAS",587.8,587.8,629.2,546.4
+"thymus: endothelial cells","GNASL","GNAS","P63092","GNAS",833.5,833.5,894.4,765.7
+"thymus: fibroblasts","GNASL","GNAS","P63092","GNAS",551.2667,551.266666666667,610.6,519.2
+"thymus: macrophages","GNASL","GNAS","P63092","GNAS",573.9,573.9,573.9,573.9
+"thymus: mesothelial cells","GNASL","GNAS","P63092","GNAS",679.6,679.6,679.6,679.6
+"thymus: plasma cells","GNASL","GNAS","P63092","GNAS",1151.4,1151.4,1170.2,1122.4
+"thymus: smooth muscle cells","GNASL","GNAS","P63092","GNAS",818.6667,818.666666666667,1007.4,590
+"thymus: t-cells","GNASL","GNAS","P63092","GNAS",531.55,531.55,586,499.5
+"tongue: basal keratinocytes","GNASL","GNAS","P63092","GNAS",523.84,523.84,646.1,436.5
+"tongue: endothelial cells","GNASL","GNAS","P63092","GNAS",523.9,523.9,631.4,416.4
+"tongue: granulocytes","GNASL","GNAS","P63092","GNAS",354.1,354.1,354.1,354.1
+"tongue: macrophages","GNASL","GNAS","P63092","GNAS",659.7,659.7,659.7,659.7
+"tongue: serous glandular cells","GNASL","GNAS","P63092","GNAS",813.1,813.1,813.1,813.1
+"tongue: smooth muscle cells","GNASL","GNAS","P63092","GNAS",520.3,520.3,520.3,520.3
+"tongue: suprabasal keratinocytes","GNASL","GNAS","P63092","GNAS",762.3333,762.333333333333,985.3,640
+"tongue: t-cells","GNASL","GNAS","P63092","GNAS",503.45,503.45,505.6,501.3
+"vascular: endothelial cells","GNASL","GNAS","P63092","GNAS",847.4,847.4,1008.6,700.6
+"vascular: fibroblasts","GNASL","GNAS","P63092","GNAS",570.85,570.85,772.9,415.1
+"vascular: macrophages","GNASL","GNAS","P63092","GNAS",625.05,625.05,677.7,572.4
+"vascular: schwann cells","GNASL","GNAS","P63092","GNAS",324.9,324.9,324.9,324.9
+"vascular: smooth muscle cells","GNASL","GNAS","P63092","GNAS",831.3333,831.333333333333,1151.2,617.5
+"vascular: t-cells","GNASL","GNAS","P63092","GNAS",447,447,447,447
+"adipose tissue: adipocytes","GNASS","GNAS","P63092","GNAS",948.4,948.4,948.4,948.4
+"adipose tissue: b-cells","GNASS","GNAS","P63092","GNAS",902.5,902.5,902.5,902.5
+"adipose tissue: dendritic cells","GNASS","GNAS","P63092","GNAS",899.8,899.8,899.8,899.8
+"adipose tissue: fibroblasts","GNASS","GNAS","P63092","GNAS",872.35,872.35,916.7,801.5
+"adipose tissue: macrophages","GNASS","GNAS","P63092","GNAS",942.4667,942.466666666667,1276.8,771.1
+"adipose tissue: monocytes","GNASS","GNAS","P63092","GNAS",575.9,575.9,575.9,575.9
+"adipose tissue: nk-cells","GNASS","GNAS","P63092","GNAS",546.3,546.3,655.8,436.8
+"adipose tissue: schwann cells","GNASS","GNAS","P63092","GNAS",1342.9,1342.9,1342.9,1342.9
+"adipose tissue: smooth muscle cells","GNASS","GNAS","P63092","GNAS",821.9,821.9,821.9,821.9
+"adipose tissue: t-cells","GNASS","GNAS","P63092","GNAS",912.3429,912.342857142857,1236.2,564.5
+"bone marrow: b-cells","GNASS","GNAS","P63092","GNAS",105.9,105.9,108,103.8
+"bone marrow: erythroid cells","GNASS","GNAS","P63092","GNAS",129.5,129.5,129.5,129.5
+"bone marrow: macrophages","GNASS","GNAS","P63092","GNAS",156.1,156.1,156.1,156.1
+"bone marrow: plasma cells","GNASS","GNAS","P63092","GNAS",164.6,164.6,164.6,164.6
+"bone marrow: t-cells","GNASS","GNAS","P63092","GNAS",86.98,86.98,113.9,66.5
+"brain: astrocytes","GNASS","GNAS","P63092","GNAS",182.1,182.1,182.1,182.1
+"brain: excitatory neurons","GNASS","GNAS","P63092","GNAS",216.2885,216.288461538462,327.9,138.8
+"brain: inhibitory neurons","GNASS","GNAS","P63092","GNAS",423.2643,423.264285714286,848.1,277.1
+"brain: microglial cells","GNASS","GNAS","P63092","GNAS",225.4,225.4,225.4,225.4
+"brain: oligodendrocyte precursor cells","GNASS","GNAS","P63092","GNAS",182.5,182.5,182.5,182.5
+"brain: oligodendrocytes","GNASS","GNAS","P63092","GNAS",150.95,150.95,157.6,144.3
+"breast: adipocytes","GNASS","GNAS","P63092","GNAS",835.5,835.5,1182.1,471.4
+"breast: breast glandular cells","GNASS","GNAS","P63092","GNAS",532.6429,532.642857142857,961.2,272.4
+"breast: breast myoepithelial cells","GNASS","GNAS","P63092","GNAS",846.1,846.1,846.1,846.1
+"breast: endothelial cells","GNASS","GNAS","P63092","GNAS",1580,1580,1580,1580
+"breast: fibroblasts","GNASS","GNAS","P63092","GNAS",423.0333,423.033333333333,559.8,192
+"breast: macrophages","GNASS","GNAS","P63092","GNAS",1015.5667,1015.56666666667,1072.7,930.7
+"breast: smooth muscle cells","GNASS","GNAS","P63092","GNAS",881.4,881.4,881.4,881.4
+"breast: t-cells","GNASS","GNAS","P63092","GNAS",627.96,627.96,944.6,384.2
+"bronchus: basal respiratory cells","GNASS","GNAS","P63092","GNAS",120.62,120.62,145.6,95
+"bronchus: ciliated cells","GNASS","GNAS","P63092","GNAS",143.4333,143.433333333333,170.2,109.9
+"bronchus: club cells","GNASS","GNAS","P63092","GNAS",136.16,136.16,179.9,99.2
+"bronchus: ionocytes","GNASS","GNAS","P63092","GNAS",140.6,140.6,140.6,140.6
+"bronchus: smooth muscle cells","GNASS","GNAS","P63092","GNAS",562.7,562.7,562.7,562.7
+"colon: distal enterocytes","GNASS","GNAS","P63092","GNAS",264.75,264.75,397.9,71.3
+"colon: enteroendocrine cells","GNASS","GNAS","P63092","GNAS",213.1,213.1,213.1,213.1
+"colon: intestinal goblet cells","GNASS","GNAS","P63092","GNAS",241.6,241.6,241.6,241.6
+"colon: paneth cells","GNASS","GNAS","P63092","GNAS",275,275,275,275
+"colon: t-cells","GNASS","GNAS","P63092","GNAS",224.2,224.2,224.2,224.2
+"colon: undifferentiated cells","GNASS","GNAS","P63092","GNAS",272.9667,272.966666666667,385.7,209.4
+"endometrium: ciliated cells","GNASS","GNAS","P63092","GNAS",474.5,474.5,474.5,474.5
+"endometrium: endometrial stromal cells","GNASS","GNAS","P63092","GNAS",535.6625,535.6625,696.1,413.2
+"endometrium: endothelial cells","GNASS","GNAS","P63092","GNAS",671.2,671.2,725.6,616.8
+"endometrium: glandular and luminal cells","GNASS","GNAS","P63092","GNAS",800.2909,800.290909090909,1619.9,469.4
+"endometrium: macrophages","GNASS","GNAS","P63092","GNAS",620.5,620.5,620.5,620.5
+"endometrium: smooth muscle cells","GNASS","GNAS","P63092","GNAS",643.9,643.9,643.9,643.9
+"endometrium: t-cells","GNASS","GNAS","P63092","GNAS",619.6,619.6,619.6,619.6
+"esophagus: b-cells","GNASS","GNAS","P63092","GNAS",106.2,106.2,106.2,106.2
+"esophagus: basal squamous epithelial cells","GNASS","GNAS","P63092","GNAS",198.8,198.8,198.8,198.8
+"esophagus: endothelial cells","GNASS","GNAS","P63092","GNAS",580.8,580.8,904.9,256.7
+"esophagus: fibroblasts","GNASS","GNAS","P63092","GNAS",167.7,167.7,173.4,160.4
+"esophagus: macrophages","GNASS","GNAS","P63092","GNAS",312.1,312.1,312.1,312.1
+"esophagus: plasma cells","GNASS","GNAS","P63092","GNAS",197.5,197.5,197.5,197.5
+"esophagus: schwann cells","GNASS","GNAS","P63092","GNAS",95.8,95.8,95.8,95.8
+"esophagus: smooth muscle cells","GNASS","GNAS","P63092","GNAS",245.1,245.1,245.1,245.1
+"esophagus: squamous epithelial cells","GNASS","GNAS","P63092","GNAS",243.0333,243.033333333333,254,229.4
+"esophagus: t-cells","GNASS","GNAS","P63092","GNAS",138.7,138.7,138.7,138.7
+"eye: bipolar cells","GNASS","GNAS","P63092","GNAS",410,410,474.8,333.1
+"eye: cone photoreceptor cells","GNASS","GNAS","P63092","GNAS",93.5,93.5,93.5,93.5
+"eye: horizontal cells","GNASS","GNAS","P63092","GNAS",735.2,735.2,735.2,735.2
+"eye: muller glia cells","GNASS","GNAS","P63092","GNAS",861.625,861.625,1450.1,442.5
+"eye: rod photoreceptor cells","GNASS","GNAS","P63092","GNAS",104.5,104.5,120.9,74.9
+"fallopian tube: ciliated cells","GNASS","GNAS","P63092","GNAS",576.3,576.3,641.9,472
+"fallopian tube: endothelial cells","GNASS","GNAS","P63092","GNAS",771,771,771,771
+"fallopian tube: fibroblasts","GNASS","GNAS","P63092","GNAS",615.35,615.35,728.1,462.4
+"fallopian tube: granulocytes","GNASS","GNAS","P63092","GNAS",616.1,616.1,616.1,616.1
+"fallopian tube: lymphatic endothelial cells","GNASS","GNAS","P63092","GNAS",1324.55,1324.55,1666.4,982.7
+"fallopian tube: macrophages","GNASS","GNAS","P63092","GNAS",685.45,685.45,847,523.9
+"fallopian tube: neutrophils","GNASS","GNAS","P63092","GNAS",526.3,526.3,526.3,526.3
+"fallopian tube: plasma cells","GNASS","GNAS","P63092","GNAS",1418.1,1418.1,1418.1,1418.1
+"fallopian tube: secretory cells","GNASS","GNAS","P63092","GNAS",704,704,797.1,612.3
+"fallopian tube: smooth muscle cells","GNASS","GNAS","P63092","GNAS",1050.1667,1050.16666666667,1605.4,730
+"fallopian tube: t-cells","GNASS","GNAS","P63092","GNAS",732.95,732.95,907.2,573
+"heart muscle: cardiomyocytes","GNASS","GNAS","P63092","GNAS",1062.68,1062.68,1261.2,973.6
+"heart muscle: endothelial cells","GNASS","GNAS","P63092","GNAS",391.85,391.85,400.5,383.2
+"heart muscle: fibroblasts","GNASS","GNAS","P63092","GNAS",433.3,433.3,433.3,433.3
+"heart muscle: smooth muscle cells","GNASS","GNAS","P63092","GNAS",362.6,362.6,362.6,362.6
+"kidney: b-cells","GNASS","GNAS","P63092","GNAS",150.8,150.8,150.8,150.8
+"kidney: collecting duct cells","GNASS","GNAS","P63092","GNAS",233.4,233.4,233.4,233.4
+"kidney: distal tubular cells","GNASS","GNAS","P63092","GNAS",319.6,319.6,319.6,319.6
+"kidney: macrophages","GNASS","GNAS","P63092","GNAS",206.2,206.2,206.2,206.2
+"kidney: proximal tubular cells","GNASS","GNAS","P63092","GNAS",109.9,109.9,166.3,55.3
+"kidney: t-cells","GNASS","GNAS","P63092","GNAS",128.6,128.6,128.6,128.6
+"liver: b-cells","GNASS","GNAS","P63092","GNAS",256,256,256,256
+"liver: cholangiocytes","GNASS","GNAS","P63092","GNAS",232.8,232.8,232.8,232.8
+"liver: endothelial cells","GNASS","GNAS","P63092","GNAS",817.5,817.5,817.5,817.5
+"liver: erythroid cells","GNASS","GNAS","P63092","GNAS",349.6,349.6,349.6,349.6
+"liver: fibroblasts","GNASS","GNAS","P63092","GNAS",276.3,276.3,276.3,276.3
+"liver: hepatocytes","GNASS","GNAS","P63092","GNAS",262.5,262.5,585.6,157.5
+"liver: kupffer cells","GNASS","GNAS","P63092","GNAS",679.425,679.425,1436.8,242.8
+"liver: plasma cells","GNASS","GNAS","P63092","GNAS",591.3,591.3,591.3,591.3
+"liver: smooth muscle cells","GNASS","GNAS","P63092","GNAS",375.7,375.7,375.7,375.7
+"liver: t-cells","GNASS","GNAS","P63092","GNAS",166,166,206.2,122.4
+"lung: alveolar cells type 1","GNASS","GNAS","P63092","GNAS",766.35,766.35,919.2,613.5
+"lung: alveolar cells type 2","GNASS","GNAS","P63092","GNAS",771.275,771.275,858.8,725.1
+"lung: b-cells","GNASS","GNAS","P63092","GNAS",917.5,917.5,917.5,917.5
+"lung: ciliated cells","GNASS","GNAS","P63092","GNAS",886.6,886.6,1106.4,666.8
+"lung: club cells","GNASS","GNAS","P63092","GNAS",827.3,827.3,827.3,827.3
+"lung: endothelial cells","GNASS","GNAS","P63092","GNAS",611.8,611.8,905.6,369.6
+"lung: fibroblasts","GNASS","GNAS","P63092","GNAS",564.3,564.3,564.3,564.3
+"lung: granulocytes","GNASS","GNAS","P63092","GNAS",689.2,689.2,689.2,689.2
+"lung: macrophages","GNASS","GNAS","P63092","GNAS",1054.2429,1054.24285714286,1531.4,610.1
+"lung: smooth muscle cells","GNASS","GNAS","P63092","GNAS",686.6,686.6,686.6,686.6
+"lung: t-cells","GNASS","GNAS","P63092","GNAS",552.45,552.45,658.4,446.5
+"lymph node: b-cells","GNASS","GNAS","P63092","GNAS",181.3,181.3,199.5,150.7
+"lymph node: mixed cell types","GNASS","GNAS","P63092","GNAS",159.8,159.8,159.8,159.8
+"lymph node: t-cells","GNASS","GNAS","P63092","GNAS",138.7333,138.733333333333,167.4,92.8
+"ovary: endothelial cells","GNASS","GNAS","P63092","GNAS",537.2,537.2,537.2,537.2
+"ovary: granulosa cells","GNASS","GNAS","P63092","GNAS",456.6,456.6,456.6,456.6
+"ovary: lymphatic endothelial cells","GNASS","GNAS","P63092","GNAS",605.6,605.6,605.6,605.6
+"ovary: mixed immune cells","GNASS","GNAS","P63092","GNAS",609.9,609.9,609.9,609.9
+"ovary: oocytes","GNASS","GNAS","P63092","GNAS",507.3,507.3,507.3,507.3
+"ovary: ovarian stromal cells","GNASS","GNAS","P63092","GNAS",303.1444,303.144444444444,709.9,180.5
+"ovary: smooth muscle cells","GNASS","GNAS","P63092","GNAS",967.3,967.3,1534.7,372.4
+"pancreas: ductal cells","GNASS","GNAS","P63092","GNAS",257.16,257.16,380.8,171.9
+"pancreas: endothelial cells","GNASS","GNAS","P63092","GNAS",160.3,160.3,160.3,160.3
+"pancreas: exocrine glandular cells","GNASS","GNAS","P63092","GNAS",284.96,284.96,411.1,173.9
+"pancreas: fibroblasts","GNASS","GNAS","P63092","GNAS",231,231,231,231
+"pancreas: macrophages","GNASS","GNAS","P63092","GNAS",193.2,193.2,193.2,193.2
+"pancreas: mixed cell types","GNASS","GNAS","P63092","GNAS",409.6667,409.666666666667,539.2,291.9
+"pancreas: mixed immune cells","GNASS","GNAS","P63092","GNAS",171.3,171.3,171.3,171.3
+"pancreas: pancreatic endocrine cells","GNASS","GNAS","P63092","GNAS",933.9,933.9,933.9,933.9
+"pbmc: b-cells","GNASS","GNAS","P63092","GNAS",166.2,166.2,166.2,166.2
+"pbmc: dendritic cells","GNASS","GNAS","P63092","GNAS",302.2,302.2,302.2,302.2
+"pbmc: macrophages","GNASS","GNAS","P63092","GNAS",249.3,249.3,249.3,249.3
+"pbmc: monocytes","GNASS","GNAS","P63092","GNAS",232.4,232.4,232.4,232.4
+"pbmc: nk-cells","GNASS","GNAS","P63092","GNAS",144.1,144.1,144.1,144.1
+"pbmc: platelets","GNASS","GNAS","P63092","GNAS",779.9,779.9,779.9,779.9
+"pbmc: t-cells","GNASS","GNAS","P63092","GNAS",162.8,162.8,170.7,154.6
+"placenta: cytotrophoblasts","GNASS","GNAS","P63092","GNAS",709.4571,709.457142857143,1088.2,401.6
+"placenta: endothelial cells","GNASS","GNAS","P63092","GNAS",347.4,347.4,347.4,347.4
+"placenta: extravillous trophoblasts","GNASS","GNAS","P63092","GNAS",270.2,270.2,375.3,129.4
+"placenta: fibroblasts","GNASS","GNAS","P63092","GNAS",650.1333,650.133333333333,1210,278.7
+"placenta: hofbauer cells","GNASS","GNAS","P63092","GNAS",316.5333,316.533333333333,390,208.8
+"placenta: mixed immune cells","GNASS","GNAS","P63092","GNAS",280.3,280.3,315.3,245.3
+"placenta: smooth muscle cells","GNASS","GNAS","P63092","GNAS",198.5667,198.566666666667,248.9,164.9
+"placenta: syncytiotrophoblasts","GNASS","GNAS","P63092","GNAS",1226.8,1226.8,1226.8,1226.8
+"placenta: t-cells","GNASS","GNAS","P63092","GNAS",188.9,188.9,188.9,188.9
+"prostate: basal prostatic cells","GNASS","GNAS","P63092","GNAS",447.7,447.7,485.7,409.7
+"prostate: club cells","GNASS","GNAS","P63092","GNAS",494.7,494.7,494.7,494.7
+"prostate: endothelial cells","GNASS","GNAS","P63092","GNAS",495.75,495.75,528,463.5
+"prostate: fibroblasts","GNASS","GNAS","P63092","GNAS",440.2,440.2,440.2,440.2
+"prostate: macrophages","GNASS","GNAS","P63092","GNAS",618.9,618.9,618.9,618.9
+"prostate: mixed cell types","GNASS","GNAS","P63092","GNAS",747.5667,747.566666666667,821.8,669.3
+"prostate: prostatic glandular cells","GNASS","GNAS","P63092","GNAS",507.8,507.8,558.6,457
+"prostate: smooth muscle cells","GNASS","GNAS","P63092","GNAS",733.5,733.5,733.5,733.5
+"prostate: t-cells","GNASS","GNAS","P63092","GNAS",484.95,484.95,549.6,420.3
+"rectum: distal enterocytes","GNASS","GNAS","P63092","GNAS",292.7,292.7,292.7,292.7
+"rectum: enteroendocrine cells","GNASS","GNAS","P63092","GNAS",452.8,452.8,452.8,452.8
+"rectum: intestinal goblet cells","GNASS","GNAS","P63092","GNAS",287.4,287.4,316.3,243.1
+"rectum: mixed immune cells","GNASS","GNAS","P63092","GNAS",258,258,258,258
+"rectum: paneth cells","GNASS","GNAS","P63092","GNAS",262.8,262.8,262.8,262.8
+"rectum: undifferentiated cells","GNASS","GNAS","P63092","GNAS",289.45,289.45,347.9,231
+"salivary gland: b-cells","GNASS","GNAS","P63092","GNAS",621,621,641.1,600.9
+"salivary gland: endothelial cells","GNASS","GNAS","P63092","GNAS",655.4,655.4,655.4,655.4
+"salivary gland: fibroblasts","GNASS","GNAS","P63092","GNAS",505.4,505.4,528.3,481.8
+"salivary gland: macrophages","GNASS","GNAS","P63092","GNAS",574.9,574.9,599.9,549.9
+"salivary gland: mixed immune cells","GNASS","GNAS","P63092","GNAS",573.7,573.7,573.7,573.7
+"salivary gland: mucus glandular cells","GNASS","GNAS","P63092","GNAS",729.75,729.75,917.3,542.2
+"salivary gland: plasma cells","GNASS","GNAS","P63092","GNAS",667.5,667.5,667.5,667.5
+"salivary gland: salivary duct cells","GNASS","GNAS","P63092","GNAS",531.1,531.1,531.1,531.1
+"salivary gland: serous glandular cells","GNASS","GNAS","P63092","GNAS",1187.5714,1187.57142857143,2238.7,525
+"salivary gland: smooth muscle cells","GNASS","GNAS","P63092","GNAS",820.95,820.95,929.7,712.2
+"salivary gland: t-cells","GNASS","GNAS","P63092","GNAS",475.05,475.05,478.7,471.4
+"skeletal muscle: endothelial cells","GNASS","GNAS","P63092","GNAS",721.1,721.1,815.7,537.1
+"skeletal muscle: fibroblasts","GNASS","GNAS","P63092","GNAS",782.8333,782.833333333333,1521.2,380.2
+"skeletal muscle: macrophages","GNASS","GNAS","P63092","GNAS",598.3,598.3,755,441.6
+"skeletal muscle: mixed cell types","GNASS","GNAS","P63092","GNAS",2216.9,2216.9,3405.5,1028.3
+"skeletal muscle: skeletal myocytes","GNASS","GNAS","P63092","GNAS",1120.2,1120.2,1120.2,1120.2
+"skeletal muscle: smooth muscle cells","GNASS","GNAS","P63092","GNAS",532.4,532.4,534.9,529.9
+"skeletal muscle: t-cells","GNASS","GNAS","P63092","GNAS",545.2,545.2,545.2,545.2
+"skin: b-cells","GNASS","GNAS","P63092","GNAS",464.1,464.1,464.1,464.1
+"skin: basal keratinocytes","GNASS","GNAS","P63092","GNAS",122.6,122.6,122.6,122.6
+"skin: endothelial cells","GNASS","GNAS","P63092","GNAS",387.4,387.4,640.3,228.8
+"skin: fibroblasts","GNASS","GNAS","P63092","GNAS",203.85,203.85,266.3,168
+"skin: granulocytes","GNASS","GNAS","P63092","GNAS",221.6,221.6,221.6,221.6
+"skin: langerhans cells","GNASS","GNAS","P63092","GNAS",429.2,429.2,487.3,371.1
+"skin: macrophages","GNASS","GNAS","P63092","GNAS",314.2,314.2,314.2,314.2
+"skin: melanocytes","GNASS","GNAS","P63092","GNAS",192.4,192.4,192.4,192.4
+"skin: smooth muscle cells","GNASS","GNAS","P63092","GNAS",190.5,190.5,244.1,159.3
+"skin: suprabasal keratinocytes","GNASS","GNAS","P63092","GNAS",127.5,127.5,127.5,127.5
+"skin: t-cells","GNASS","GNAS","P63092","GNAS",240.1,240.1,240.1,240.1
+"small intestine: enteroendocrine cells","GNASS","GNAS","P63092","GNAS",281.5,281.5,281.5,281.5
+"small intestine: intestinal goblet cells","GNASS","GNAS","P63092","GNAS",172.65,172.65,256.7,88.6
+"small intestine: mixed immune cells","GNASS","GNAS","P63092","GNAS",48.3,48.3,48.3,48.3
+"small intestine: paneth cells","GNASS","GNAS","P63092","GNAS",169.2,169.2,169.2,169.2
+"small intestine: proximal enterocytes","GNASS","GNAS","P63092","GNAS",286.24,286.24,403.8,209.1
+"small intestine: undifferentiated cells","GNASS","GNAS","P63092","GNAS",191.0333,191.033333333333,270.9,134.4
+"spleen: b-cells","GNASS","GNAS","P63092","GNAS",141.8,141.8,154.8,128.8
+"spleen: macrophages","GNASS","GNAS","P63092","GNAS",170.4,170.4,170.4,170.4
+"spleen: plasma cells","GNASS","GNAS","P63092","GNAS",224.2,224.2,224.2,224.2
+"spleen: t-cells","GNASS","GNAS","P63092","GNAS",123.98,123.98,143.5,88
+"stomach: b-cells","GNASS","GNAS","P63092","GNAS",152.7,152.7,152.7,152.7
+"stomach: fibroblasts","GNASS","GNAS","P63092","GNAS",136.9,136.9,136.9,136.9
+"stomach: gastric mucus-secreting cells","GNASS","GNAS","P63092","GNAS",177.5,177.5,177.5,177.5
+"stomach: macrophages","GNASS","GNAS","P63092","GNAS",128.6,128.6,128.6,128.6
+"stomach: plasma cells","GNASS","GNAS","P63092","GNAS",258.4,258.4,258.4,258.4
+"stomach: t-cells","GNASS","GNAS","P63092","GNAS",196.8,196.8,254.5,163.4
+"testis: early spermatids","GNASS","GNAS","P63092","GNAS",686.2333,686.233333333333,820.9,555.3
+"testis: endothelial cells","GNASS","GNAS","P63092","GNAS",376,376,376,376
+"testis: late spermatids","GNASS","GNAS","P63092","GNAS",1639.7714,1639.77142857143,2757.5,720.4
+"testis: leydig cells","GNASS","GNAS","P63092","GNAS",257.2,257.2,257.2,257.2
+"testis: macrophages","GNASS","GNAS","P63092","GNAS",345.9,345.9,345.9,345.9
+"testis: peritubular cells","GNASS","GNAS","P63092","GNAS",190.8,190.8,190.8,190.8
+"testis: sertoli cells","GNASS","GNAS","P63092","GNAS",247.5,247.5,247.5,247.5
+"testis: spermatocytes","GNASS","GNAS","P63092","GNAS",302.7667,302.766666666667,812.9,27.2
+"testis: spermatogonia","GNASS","GNAS","P63092","GNAS",96.3,96.3,171,21.6
+"thymus: b-cells","GNASS","GNAS","P63092","GNAS",587.8,587.8,629.2,546.4
+"thymus: endothelial cells","GNASS","GNAS","P63092","GNAS",833.5,833.5,894.4,765.7
+"thymus: fibroblasts","GNASS","GNAS","P63092","GNAS",551.2667,551.266666666667,610.6,519.2
+"thymus: macrophages","GNASS","GNAS","P63092","GNAS",573.9,573.9,573.9,573.9
+"thymus: mesothelial cells","GNASS","GNAS","P63092","GNAS",679.6,679.6,679.6,679.6
+"thymus: plasma cells","GNASS","GNAS","P63092","GNAS",1151.4,1151.4,1170.2,1122.4
+"thymus: smooth muscle cells","GNASS","GNAS","P63092","GNAS",818.6667,818.666666666667,1007.4,590
+"thymus: t-cells","GNASS","GNAS","P63092","GNAS",531.55,531.55,586,499.5
+"tongue: basal keratinocytes","GNASS","GNAS","P63092","GNAS",523.84,523.84,646.1,436.5
+"tongue: endothelial cells","GNASS","GNAS","P63092","GNAS",523.9,523.9,631.4,416.4
+"tongue: granulocytes","GNASS","GNAS","P63092","GNAS",354.1,354.1,354.1,354.1
+"tongue: macrophages","GNASS","GNAS","P63092","GNAS",659.7,659.7,659.7,659.7
+"tongue: serous glandular cells","GNASS","GNAS","P63092","GNAS",813.1,813.1,813.1,813.1
+"tongue: smooth muscle cells","GNASS","GNAS","P63092","GNAS",520.3,520.3,520.3,520.3
+"tongue: suprabasal keratinocytes","GNASS","GNAS","P63092","GNAS",762.3333,762.333333333333,985.3,640
+"tongue: t-cells","GNASS","GNAS","P63092","GNAS",503.45,503.45,505.6,501.3
+"vascular: endothelial cells","GNASS","GNAS","P63092","GNAS",847.4,847.4,1008.6,700.6
+"vascular: fibroblasts","GNASS","GNAS","P63092","GNAS",570.85,570.85,772.9,415.1
+"vascular: macrophages","GNASS","GNAS","P63092","GNAS",625.05,625.05,677.7,572.4
+"vascular: schwann cells","GNASS","GNAS","P63092","GNAS",324.9,324.9,324.9,324.9
+"vascular: smooth muscle cells","GNASS","GNAS","P63092","GNAS",831.3333,831.333333333333,1151.2,617.5
+"vascular: t-cells","GNASS","GNAS","P63092","GNAS",447,447,447,447
 "adipose tissue: t-cells","GNAT1","GNAT1","P11488","GNAT1",0.0429,0.1,0.1,0
 "brain: astrocytes","GNAT1","GNAT1","P11488","GNAT1",0.3,0.3,0.3,0.3
 "brain: inhibitory neurons","GNAT1","GNAT1","P11488","GNAT1",0.0143,0.1,0.1,0
