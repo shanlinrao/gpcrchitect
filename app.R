@@ -41,7 +41,7 @@ edges.raw <- read.csv(paste0('data/network_edges_raw_', data.version, '.csv'))
 
 # merge Gα isoform interactions
 nodes.valid[
-  nodes.valid$node_id %in% c('GNAS1', 'GNAS2'), c('node_id', 'alt_name')
+  nodes.valid$node_id %in% c('GNASL', 'GNASS'), c('node_id', 'alt_name')
 ] <- 'GNAS'
 nodes.valid[
   nodes.valid$node_id %in% c('GNAOA', 'GNAOB'), c('node_id', 'alt_name')
@@ -49,12 +49,12 @@ nodes.valid[
 nodes.valid <- nodes.valid[!duplicated(nodes.valid$node_id),]
 
 edges.valid$node2.name <- revalue(
-  edges.valid$node2.name, c(GNAS1='GNAS', GNAS2='GNAS', GNAOA='GNAO', GNAOB='GNAO')
+  edges.valid$node2.name, c(GNASL='GNAS', GNASS='GNAS', GNAOA='GNAO', GNAOB='GNAO')
   )
 edges.valid <- edges.valid[!duplicated(edges.valid[, 1:2]),]
 
 edges.raw$node2.name <- revalue(
-  edges.raw$node2.name, c(GNAS1='GNAS', GNAS2='GNAS', GNAOA='GNAO', GNAOB='GNAO')
+  edges.raw$node2.name, c(GNASL='GNAS', GNASS='GNAS', GNAOA='GNAO', GNAOB='GNAO')
 )
 edges.raw <- edges.raw[!duplicated(edges.raw),]
 
