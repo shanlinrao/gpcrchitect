@@ -1412,7 +1412,7 @@ server <- function(input, output, session) {
           cell.line.name <- input$cell.line.name2
         }
         nodes.cell <- nodes.rec()[
-          grep(cell.line.name, nodes.rec()$cell_line, fixed=T),
+          grep(paste0('\\Q', cell.line.name, '\\E(, |$)'), nodes.rec()$cell_line),
         ]
         
       } else if (input$celltabId == 'tab.cell.custom' & !is.null(rv$user.file)) {
