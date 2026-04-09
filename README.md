@@ -1,6 +1,6 @@
 # GPCRchitect
 An interactive R Shiny app that enables exploration of GPCR signalling in specific cellular contexts.<br>
-GPCRchitect is [available online](https://srao.shinyapps.io/gpcrchitect) but can alternatively be run locally from RStudio.<br>
+GPCRchitect is [available online](https://cpsb.shinyapps.io/gpcrchitect) but can alternatively be run locally from RStudio.<br>
 The underlying data and methods are described in the accompanying publication: [citation].
 
 ## Features
