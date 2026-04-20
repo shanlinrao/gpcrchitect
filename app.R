@@ -795,7 +795,10 @@ UI <- fluidPage(
         ),
         
         ### main panel displaying outputs ======================================
-        uiOutput('plt.panels')
+        column(
+          8,
+          uiOutput('plt.panels')
+        )
       )
     )
   )
