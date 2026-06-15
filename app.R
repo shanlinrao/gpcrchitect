@@ -1860,16 +1860,23 @@ server <- function(input, output, session) {
         subject <- input$rec.name
         plot.title <- paste0('Endogenous signalling potential: ', subject)
         article <- 'the'
+        edge.note <- paste0(
+          '<br><br><font color="#44546A">',
+          'For protein interactions assayed by multiple sources or methods, ',
+          'the percentage of supporting assays is also provided; please hover over the connecting line.</font>'
+        )
       } else if (input$begintabId == 'tab.query.ligand') {
         subject <- input$lig.name
         plot.title <- paste0('Signalling potential: ', subject)
         article <- 'a'
+        edge.note <- ''
       } else {
         output$plt.rec.anatogram <- renderPlot(NULL)
         
         subject <- toString(path.name())
         plot.title <- 'Endogenous signalling potential'
         article <- 'a'
+        edge.note <- ''
       }
       
       # clear cell plot if subject has changed
@@ -1882,10 +1889,10 @@ server <- function(input, output, session) {
         }
       }
       rv$plotted <- subject
-      
+
       # construct network
       net.rec <- graph_from_data_frame(
-        d = edges.rec()[, c(1:9, 12:13)], 
+        d = edges.rec()[, c(1:9, 12:15)], 
         vertices = nodes.rec()[, c(1:13, 18)], 
         directed = T
       )
@@ -1911,16 +1918,16 @@ server <- function(input, output, session) {
         ggraph(net.rec, layout = layout.pathway()) + 
           {if (input$begintabId %in% c('tab.query.receptor', 'tab.query.ligand')) list(
             geom_edge_link(
-              aes(filter = (is.na(primary) | primary == FALSE)), 
+              aes(filter = (is.na(primary) | primary == FALSE)),
               width = 1, alpha = 0.5, colour = 'grey70',
-              arrow = arrow(length = unit(4, 'mm')), 
+              arrow = arrow(length = unit(4, 'mm')),
               start_cap = circle(2, 'mm'),
               end_cap = circle(2, 'mm')
             ),
             geom_edge_link(
-              aes(filter = (!is.na(primary) & primary == TRUE)), 
+              aes(filter = (!is.na(primary) & primary == TRUE)),
               width = 1.2, alpha = 0.5, colour = 'grey30',
-              arrow = arrow(length = unit(4, 'mm')), 
+              arrow = arrow(length = unit(4, 'mm')),
               start_cap = circle(2, 'mm'),
               end_cap = circle(2, 'mm')
             )
@@ -1996,20 +2003,67 @@ server <- function(input, output, session) {
           )
       )})
       
+      # prepare node info upon hover
       plt.rec.nodes <- ggraph(net.rec, layout = layout.pathway())
       plt.rec.data <- plt.rec.nodes$data[
         plt.rec.nodes$data$class %in% 
           c('GPCR', 'class A', 'class B1', 'class B2', 'class C', 'class F', 'orphan'),
       ]
       
+      # prepare edge info upon hover
+      # enabled for receptor tab only, for clarity
+      if (input$begintabId %in% c('tab.query.receptor')) {
+        plt.prot.edges <- ggplot_build(
+          ggraph(net.rec, layout = layout.pathway()) + 
+          geom_edge_link(aes(
+            filter = edge.type %in% c('GPCR/Gα', 'GPCR/arrestin', 'GPCR/RAMP') &
+              !is.na(sources.all),
+            label = ifelse(
+              !is.na(frac.assays.supported),
+              paste0(frac.assays.supported*100, '%'), '<br>(single assay)'
+              )
+          ))
+        )
+        
+        plt.edge.data <- data.frame(plt.prot.edges$data[[1]])
+        
+        match.nodes <- sapply(
+          unique(plt.edge.data$group),
+          function(x) {
+            edge <- plt.edge.data[plt.edge.data$group == x,]
+            nodes <- plt.rec.nodes$data$name[
+              (plt.rec.nodes$data$x == edge$x[1] & plt.rec.nodes$data$y == edge$y[1]) |
+                (plt.rec.nodes$data$x == edge$x[nrow(edge)] & plt.rec.nodes$data$y == edge$y[nrow(edge)])
+            ]
+            return(paste(nodes, collapse='/'))
+          }
+        )
+        
+        plt.edge.data$nodes <- match.nodes[plt.edge.data$group]
+        
+      } else {
+        plt.edge.data <- NULL
+      }
+      
       output$hover.info <- renderUI({
         hover <- input$plt.hover
-        point <- nearPoints(
+        
+        node.point <- nearPoints(
           plt.rec.data, hover, xvar='x', yvar='y',
           threshold = 5, maxpoints = 1, addDist = TRUE
         )
         
-        if (nrow(point) == 0) return(NULL)
+        if (!is.null(plt.edge.data)) {
+          edge.point <- nearPoints(
+            plt.edge.data, hover, xvar='x', yvar='y',
+            threshold = 5, maxpoints = 1, addDist = TRUE
+          )
+        } else {
+          edge.point <- data.frame(x = numeric(), y = numeric())
+        }
+        
+        if (nrow(node.point) == 0 && nrow(edge.point) == 0) return(NULL)
+        
         # distance in pixels from bottom left of the plot 
         left.px <- hover$coords_css$x
         top.px <- hover$coords_css$y
@@ -2022,24 +2076,36 @@ server <- function(input, output, session) {
           'left:', left.px + 2, 'px; top:', top.px + 2, 'px;'
         )
         
-        wellPanel(
-          style = style,
-          p(HTML(paste0(
-            '<b>receptor: </b>', point$name, '<br>',
-            '<b>coverage: </b>', round(
-              nodes.info$frac.assayed.all[nodes.info$node_id == point$name], 2
-            ), '<br>',
-            '<b>consensus: </b>', round(
-              nodes.info$replicability[nodes.info$node_id == point$name], 2
-            )
-          )))
-        )
+        if (nrow(node.point) > 0) {
+          wellPanel(
+            style = style,
+            p(HTML(paste0(
+              '<b>receptor: </b>', node.point$name, '<br>',
+              '<b>coverage: </b>', round(
+                nodes.info$frac.assayed.all[nodes.info$node_id == node.point$name], 2
+              ), '<br>',
+              '<b>consensus: </b>', round(
+                nodes.info$replicability[nodes.info$node_id == node.point$name], 2
+              )
+            )))
+          )
+        } else if (nrow(edge.point) > 0) {
+          wellPanel(
+            style = style,
+            p(HTML(paste0(
+              '<b>interaction: </b>', edge.point$nodes, '<br>',
+              '<b>assay support: </b>', edge.point$label
+            )))
+          )
+        }
+        
       })
       
       hover.note <- paste0(
         '<br><font color="#44546A">Please hover over ',
         article,
-        ' receptor to see its data coverage and consensus scores, each with a maximum of 1</font>'
+        ' receptor to see its data coverage and consensus scores, each with a maximum of 1.</font>',
+        edge.note
       )
       
       if (input$begintabId == 'tab.query.receptor') {
@@ -2268,12 +2334,12 @@ server <- function(input, output, session) {
         expressed <- nodes.rec$node_id[
           nodes.rec$nTPM >= nTPM.cutoff & !is.na(nodes.rec$nTPM)
         ]
-        
+
         if (length(expressed) > 0) {
           
           if (input$begintabId %in% c('tab.query.receptor', 'tab.query.ligand')) {
             net.cell <- graph_from_data_frame(
-              d = edges.rec()[, c(1:9, 12:15)], 
+              d = edges.rec()[, c(1:9, 12:17)], 
               vertices = nodes.rec[, c(1:13, 18, ncol(nodes.rec))], 
               directed = T
             )
@@ -2290,7 +2356,7 @@ server <- function(input, output, session) {
           } else {
             
             net.cell <- graph_from_data_frame(
-              d = edges.rec()[, c(1:9, 12, 13:15)], 
+              d = edges.rec()[, c(1:9, 12:17)], 
               vertices = nodes.rec[, c(1:13, 18, ncol(nodes.rec))], 
               directed = T
             )
