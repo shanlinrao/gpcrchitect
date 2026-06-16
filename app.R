@@ -4,6 +4,7 @@ suppressPackageStartupMessages({
   library(shinyjs)
   library(shinyWidgets)
   library(shinyBS)
+  library(shinycssloaders)
   
   library(jsonlite)
   
@@ -21,8 +22,8 @@ suppressPackageStartupMessages({
   
 })
 
-source("R/stylistic.R")
-source("R/functions.R")
+source('R/stylistic.R')
+source('R/functions.R')
 
 
 # RETRIEVE NETWORK DATA ########################################################
@@ -811,6 +812,10 @@ UI <- fluidPage(
 # SERVER FUNCTION ##############################################################
 
 server <- function(input, output, session) {
+  
+  output$plt.rec.anatogram <- renderPlot(NULL)
+  output$plt.rec.potential <- renderPlot(NULL)
+  output$plt.cell.paths <- renderPlot(NULL)
   
   updateSelectizeInput(
     session, inputId = 'lig.name', server = TRUE,
@@ -2567,21 +2572,28 @@ server <- function(input, output, session) {
     column(
       8,
       if (rv$plotted %in% c(rec.sel, lig.sel)) {
-        plotOutput('plt.rec.anatogram')
+        withSpinner(
+          plotOutput('plt.rec.anatogram'), color = '#b3c2cb', type = 1
+        )
       } else {
         NULL
       },
       div(
         style = 'position: relative',
-        plotOutput(
-          outputId = 'plt.rec.potential',
-          hover = hoverOpts(
-            'plt.hover', delay = 100, delayType = 'debounce'
-          )
+        withSpinner(
+          plotOutput(
+            outputId = 'plt.rec.potential',
+            hover = hoverOpts(
+              'plt.hover', delay = 100, delayType = 'debounce'
+            )
+          ),
+          color = '#b3c2cb', type = 1, caption = 'Preparing plot...'
         ),
         uiOutput('hover.info')
       ),
-      plotOutput(outputId = 'plt.cell.paths'), color = '#b3c2cb', type = 1
+      withSpinner(
+        plotOutput(outputId = 'plt.cell.paths'), color = '#b3c2cb', type = 1
+      )
     )
   })
   
