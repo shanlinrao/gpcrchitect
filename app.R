@@ -4,6 +4,7 @@ suppressPackageStartupMessages({
   library(shinyjs)
   library(shinyWidgets)
   library(shinyBS)
+  library(shinycssloaders)
   
   library(jsonlite)
   
@@ -2567,21 +2568,28 @@ server <- function(input, output, session) {
     column(
       8,
       if (rv$plotted %in% c(rec.sel, lig.sel)) {
-        plotOutput('plt.rec.anatogram')
+        withSpinner(
+          plotOutput('plt.rec.anatogram'), color = '#b3c2cb', type = 1
+        )
       } else {
         NULL
       },
       div(
         style = 'position: relative',
-        plotOutput(
-          outputId = 'plt.rec.potential',
-          hover = hoverOpts(
-            'plt.hover', delay = 100, delayType = 'debounce'
-          )
+        withSpinner(
+          plotOutput(
+            outputId = 'plt.rec.potential',
+            hover = hoverOpts(
+              'plt.hover', delay = 100, delayType = 'debounce'
+            )
+          ),
+          color = '#b3c2cb', type = 1
         ),
         uiOutput('hover.info')
       ),
-      plotOutput(outputId = 'plt.cell.paths'), color = '#b3c2cb', type = 1
+      withSpinner(
+        plotOutput(outputId = 'plt.cell.paths'), color = '#b3c2cb', type = 1
+      )
     )
   })
   
