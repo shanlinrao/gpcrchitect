@@ -22,8 +22,8 @@ suppressPackageStartupMessages({
   
 })
 
-source("R/stylistic.R")
-source("R/functions.R")
+source('R/stylistic.R')
+source('R/functions.R')
 
 
 # RETRIEVE NETWORK DATA ########################################################
@@ -812,6 +812,10 @@ UI <- fluidPage(
 # SERVER FUNCTION ##############################################################
 
 server <- function(input, output, session) {
+  
+  output$plt.rec.anatogram <- renderPlot(NULL)
+  output$plt.rec.potential <- renderPlot(NULL)
+  output$plt.cell.paths <- renderPlot(NULL)
   
   updateSelectizeInput(
     session, inputId = 'lig.name', server = TRUE,
@@ -2583,7 +2587,7 @@ server <- function(input, output, session) {
               'plt.hover', delay = 100, delayType = 'debounce'
             )
           ),
-          color = '#b3c2cb', type = 1
+          color = '#b3c2cb', type = 1, caption = 'Preparing plot...'
         ),
         uiOutput('hover.info')
       ),
