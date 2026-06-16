@@ -190,7 +190,7 @@ UI <- fluidPage(
     # information icon popover
     tags$style(HTML(sprintf(
       'body {font-family: %1$s;} 
-      .popover-content {font-family: %1$s; text-align: justify; color: #44546A;}
+      .popover-content {font-family: %1$s; text-align: justify; color: #44546a;}
       .popover-title {font-family: %1$s; text-align: center;}', typeface
     ))),
     
@@ -710,7 +710,7 @@ UI <- fluidPage(
             inputId = 'show.panel1', 
             label = div(
               'Add GPCR interaction', 
-              style = 'font-size: 20px; color: #44546A; margin-bottom: -20px;'
+              style = 'font-size: 20px; color: #44546a; margin-bottom: -20px;'
             ),
             value = FALSE, inline = TRUE, width = '300px'
           ),
@@ -743,7 +743,7 @@ UI <- fluidPage(
             inputId = 'show.panel2', 
             label = div(
               'Upload expression data', 
-              style = 'font-size: 20px; color: #44546A; margin-bottom: -20px;'
+              style = 'font-size: 20px; color: #44546a; margin-bottom: -20px;'
             ),
             value = FALSE, 
             inline = TRUE, 
@@ -770,7 +770,7 @@ UI <- fluidPage(
             inputId = 'show.panel3', 
             label = div(
               'Cell model suggestion', 
-              style = 'font-size: 20px; color: #44546A; margin-bottom: -20px;'
+              style = 'font-size: 20px; color: #44546a; margin-bottom: -20px;'
             ),
             value = FALSE, 
             inline = TRUE, 
@@ -935,8 +935,28 @@ server <- function(input, output, session) {
               (edges.raw$node1.name %in% rec.names | edges.raw$node2.name %in% rec.names) &
                 !is.na(edges.raw$weight.value),
             ]
+            edges.prot <- edges.prot[!duplicated(edges.prot[, 1:2]),]
+            
+            edges.prot$sources.all <- ''
+            edges.prot$frac.assays.supported <- sapply(
+              1:nrow(edges.prot),
+              function(x) {
+                all.data <- edges.raw$weight.value[
+                  edges.raw$node1.name == edges.prot$node1.name[x] &
+                    edges.raw$node2.name == edges.prot$node2.name[x]
+                ]
+                return(ifelse(
+                  length(all.data) > 1,
+                  round(
+                    sum(!is.na(all.data))/length(all.data), 3
+                  ),
+                  NA
+                ))
+              }
+            )
+            
             edges.dir <- rbind.fill(
-              edges.prot[!duplicated(edges.prot[, 1:2]),],
+              edges.prot,
               edges.dir[edges.dir$edge.type == 'GPCR/ligand',]
             )
           }
@@ -1134,7 +1154,7 @@ server <- function(input, output, session) {
     # check extension
     if (tolower(tools::file_ext(input$uploaded$name)) != 'csv') {
       output$upload.error <- renderUI({
-        HTML('<font color="#BD624C">Could not read file, please ensure it is in CSV format.</font>')
+        HTML('<font color="#bd624c">Could not read file, please ensure it is in CSV format.</font>')
       })
       rv$user.file <- NULL
       return(NULL)
@@ -1147,7 +1167,7 @@ server <- function(input, output, session) {
       )
     }, error = function(e) {
       output$upload.error <- renderUI({
-        HTML('<font color="#BD624C">Could not read file, please ensure it is in CSV format.</font>')
+        HTML('<font color="#bd624c">Could not read file, please ensure it is in CSV format.</font>')
       })
       rv$user.file <- NULL
       return(NULL)
@@ -1171,7 +1191,7 @@ server <- function(input, output, session) {
     if (length(missing.groups) > 0) {
       output$upload.error <- renderUI({
         HTML(paste0(
-          '<font color="#BD624C">Required column(s) not found: ', 
+          '<font color="#bd624c">Required column(s) not found: ', 
           paste(missing.groups, collapse = ' and '), '.</font>'
         ))
       })
@@ -1182,7 +1202,7 @@ server <- function(input, output, session) {
     # check for data entries
     if (nrow(df) == 0) {
       output$upload.error <- renderUI({
-        HTML('<font color="#BD624C">No data entry found, please check your file.</font>')
+        HTML('<font color="#bd624c">No data entry found, please check your file.</font>')
       })
       rv$user.file <- NULL
       return(NULL)
@@ -1206,7 +1226,7 @@ server <- function(input, output, session) {
     if (matched == 0) {
       output$upload.error <- renderUI({
         HTML(paste0(
-          "<font color='#44546A'>Thank you. Upload Successful. Using <i>", 
+          "<font color='#44546a'>Thank you. Upload Successful. Using <i>", 
           print.id.type, "</i> as node identifier.<br><br>",
           "However, no entry could be matched to our reference data for ",
           "GPCR pathway proteins. Please check your file.</font>"
@@ -1259,7 +1279,7 @@ server <- function(input, output, session) {
     
     output$upload.error <- renderUI({
       HTML(paste0(
-        "<font color='#44546A'>Thank you. Upload Successful. Using <i>", 
+        "<font color='#44546a'>Thank you. Upload Successful. Using <i>", 
         print.context, "</i> as the context and <i>", 
         print.id.type, "</i> as node identifier.<br><br>",
         print.num.col, "</i> column is found.", 
@@ -1835,7 +1855,7 @@ server <- function(input, output, session) {
       }
     } else {
       output$cell.model.list <- renderUI({isolate(
-        HTML('<font color="#BD624C">Please select a cell type or custom context.</font>')
+        HTML('<font color="#bd624c">Please select a cell type or custom context.</font>')
       )})
     }
   })
@@ -1864,7 +1884,7 @@ server <- function(input, output, session) {
         plot.title <- paste0('Endogenous signalling potential: ', subject)
         article <- 'the'
         edge.note <- paste0(
-          '<br><br><font color="#44546A">',
+          '<br><br><font color="#44546a">',
           'For protein interactions assayed by multiple sources or methods, ',
           'the percentage of supporting assays is also provided; please hover over the connecting line.</font>'
         )
@@ -2105,7 +2125,7 @@ server <- function(input, output, session) {
       })
       
       hover.note <- paste0(
-        '<br><font color="#44546A">Please hover over ',
+        '<br><font color="#44546a">Please hover over ',
         article,
         ' receptor to see its data coverage and consensus scores, each with a maximum of 1.</font>',
         edge.note
@@ -2171,7 +2191,7 @@ server <- function(input, output, session) {
       }
       
       plt.rec.dis <- gganatogram(
-        data = rec.dis(), fillOutline = '#D1D1D1', organism = 'human', fill = 'value'
+        data = rec.dis(), fillOutline = '#d1d1d1', organism = 'human', fill = 'value'
       ) + 
         theme_void() +
         theme(
@@ -2185,7 +2205,7 @@ server <- function(input, output, session) {
         )
       
       plt.rec.ga <- gganatogram(
-        data = sig.ga, fillOutline = '#D1D1D1', organism = 'human', fill = 'value'
+        data = sig.ga, fillOutline = '#d1d1d1', organism = 'human', fill = 'value'
       ) + 
         theme_void() +
         theme(
@@ -2199,7 +2219,7 @@ server <- function(input, output, session) {
         )
       
       plt.rec.div <- gganatogram(
-        data = sig.div(), fillOutline = '#D1D1D1', organism = 'human', fill = 'value'
+        data = sig.div(), fillOutline = '#d1d1d1', organism = 'human', fill = 'value'
       ) + 
         theme_void() +
         theme(
@@ -2561,7 +2581,7 @@ server <- function(input, output, session) {
         ),
         uiOutput('hover.info')
       ),
-      plotOutput(outputId = 'plt.cell.paths')
+      plotOutput(outputId = 'plt.cell.paths'), color = '#b3c2cb', type = 1
     )
   })
   
