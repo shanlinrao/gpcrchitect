@@ -424,7 +424,7 @@ UI <- fluidPage(
         HTML('
         GPCRchitect is developed by the 
         <a href="https://www.phar.cam.ac.uk/research/marti" target="_blank">Marti-Solano Lab</a> 
-        at the Department of Pharmacology, University of Cambridge.
+        in the Department of Pharmacology, University of Cambridge.
         ')
       )
     )
