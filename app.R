@@ -348,7 +348,9 @@ UI <- fluidPage(
         </p>
         
         <h4 style="margin-top: 20px;">Underlying data sources</h4>
-        
+        <p>
+          <i>Updated: January 2026 (network data v2026.01)</i>
+        </p>
         <ul style="list-style-type: none; padding-left: 0;">
         
           <li><strong>GPCR/Gα</strong>
