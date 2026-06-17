@@ -2042,7 +2042,10 @@ server <- function(input, output, session) {
           geom_edge_link(aes(
             filter = edge.type %in% c('GPCR/Gα', 'GPCR/arrestin', 'GPCR/RAMP') &
               !is.na(sources.all),
-            label = assay.support.info
+            label = ifelse(
+              assay.support.info != '1/1',
+              assay.support.info, '(single assay)'
+            )
           ))
         )
         
