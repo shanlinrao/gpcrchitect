@@ -943,19 +943,15 @@ server <- function(input, output, session) {
             edges.prot <- edges.prot[!duplicated(edges.prot[, 1:2]),]
             
             edges.prot$sources.all <- ''
-            edges.prot$frac.assays.supported <- sapply(
+            edges.prot$assay.support.info <- sapply(
               1:nrow(edges.prot),
               function(x) {
                 all.data <- edges.raw$weight.value[
                   edges.raw$node1.name == edges.prot$node1.name[x] &
                     edges.raw$node2.name == edges.prot$node2.name[x]
                 ]
-                return(ifelse(
-                  length(all.data) > 1,
-                  round(
-                    sum(!is.na(all.data))/length(all.data), 3
-                  ),
-                  NA
+                return(paste0(
+                  sum(!is.na(all.data)), '/', length(all.data)
                 ))
               }
             )
@@ -1891,7 +1887,7 @@ server <- function(input, output, session) {
         edge.note <- paste0(
           '<br><br><font color="#44546a">',
           'For protein interactions assayed by multiple sources or methods, ',
-          'the percentage of supporting assays is also provided; please hover over the connecting line.</font>'
+          'the fraction of supporting assays is also provided; please hover over the connecting line.</font>'
         )
       } else if (input$begintabId == 'tab.query.ligand') {
         subject <- input$lig.name
@@ -2046,10 +2042,7 @@ server <- function(input, output, session) {
           geom_edge_link(aes(
             filter = edge.type %in% c('GPCR/Gα', 'GPCR/arrestin', 'GPCR/RAMP') &
               !is.na(sources.all),
-            label = ifelse(
-              !is.na(frac.assays.supported),
-              paste0(frac.assays.supported*100, '%'), '<br>(single assay)'
-              )
+            label = assay.support.info
           ))
         )
         
