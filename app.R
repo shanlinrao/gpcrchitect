@@ -32,6 +32,8 @@ data.updated <- 'January 2026'
 data.version <- 'v2026.01'
 
 GPCRdb.accessed <- '2025-06'
+Gproteindb.accessed <- 'February 2024'
+GtoPdb.release <- '2025.4'
 HPA.version <- 'v23.0'
 
 # curated non-zero edges with corresponding nodes annotated with expression data
@@ -366,7 +368,8 @@ UI <- fluidPage(
             <li>Okashah et al. (2020) <i>Proc Natl Acad Sci U S A</i> 117, 21723–21730, DOI: 10.1073/pnas.2003787117</li>
             <li>Olsen et al. (2020) <i>Nat Chem Biol</i> 16, 841–849, DOI: 10.1038/s41589-020-0535-8</li>
           </ul>
-          Retrieved via GPCRdb (<a href="https://gproteindb.org/signprot/coupling_datasets" target="_blank">https://gproteindb.org/signprot/coupling_datasets</a>)
+          Retrieved via GPCRdb (<a href="https://gproteindb.org/signprot/coupling_datasets" target="_blank">https://gproteindb.org/signprot/coupling_datasets</a>, accessed ',
+          Gproteindb.accessed,')
           alongside unpublished datasets therein; 
           Pándy-Szekeres et al. (2024) <i>Nucleic Acids Res</i> 52, 
           D466–D475, DOI: 10.1093/nar/gkad1089
@@ -397,7 +400,7 @@ UI <- fluidPage(
           <li style="margin-top: 5px;"><strong>GPCR/ligand</strong>
           <ul style="list-style-type: circle;">
             <li>
-              The IUPHAR/BPS Guide to Pharmacology (<a href="https://www.guidetopharmacology.org" target="_blank">https://www.guidetopharmacology.org</a>), 
+              The IUPHAR/BPS Guide to Pharmacology (release ', GtoPdb.release, '; <a href="https://www.guidetopharmacology.org" target="_blank">https://www.guidetopharmacology.org</a>), 
               Harding et al. (2026) <i>Nucleic Acids Res</i> 54, D1446–D1456, DOI: 10.1093/nar/gkaf1067
             </li>
           </ul>
@@ -406,7 +409,7 @@ UI <- fluidPage(
           <li style="margin-top: 5px;"><strong>Single-cell transcriptomics</strong>
           <ul style="list-style-type: circle;">
             <li>
-              The Human Protein Atlas (<a href="https://www.proteinatlas.org" target="_blank">https://www.proteinatlas.org</a>); 
+              The Human Protein Atlas (', HPA.version, '; <a href="https://www.proteinatlas.org" target="_blank">https://www.proteinatlas.org</a>); 
               Karlsson et al. (2021) <i>Sci Adv</i> 7, eabh2169, DOI: 10.1126/sciadv.abh2169; 
               Jin et al. (2023) <i>Nat Commun</i> 14, 5417, DOI: 10.1038/s41467-023-41132-w
             </li>
