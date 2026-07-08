@@ -1,5 +1,7 @@
-# stylistic.R
-# stylistic settings for GPCRchitect Shiny app
+# Copyright 2026 Shanlin Rao
+# SPDX-License-Identifier: Apache-2.0
+
+# Stylistic settings for GPCRchitect Shiny app
 
 
 colour.key <- c(

@@ -1,5 +1,7 @@
-# functions.R
-# custom functions for GPCRchitect Shiny app
+# Copyright 2026 Shanlin Rao
+# SPDX-License-Identifier: Apache-2.0
+
+# Custom functions for GPCRchitect Shiny app
 
 
 # generate coordinate grid centred around (xc, yc) =============================
