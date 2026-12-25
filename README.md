@@ -16,7 +16,7 @@ For step-by-step instructions, see the **Usage** tab in the app.
 ## Running in RStudio
 
 ### Requirements
-- R (tested with 4.5.2)
+- R (tested with 4.5.2 and 4.5.3)
 - RStudio
 
 ### Installation
