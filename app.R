@@ -361,8 +361,10 @@ UI <- fluidPage(
         HTML(paste0('
         <h4 style="margin-top: 20px;">Primary citation</h4>
         <p>
-          If you use GPCRchitect in your work, please cite:<br>
-          [citation]
+          If you use GPCRchitect in your work, please cite:
+        </p>
+        <p>
+          Rao, Marti-Solano, et al. (2026) GPCR signalling network reconstruction uncovers cell-specific wiring and pathway-to-phenotype relationships.
         </p>
         
         <h4 style="margin-top: 20px;">Underlying data sources</h4>
